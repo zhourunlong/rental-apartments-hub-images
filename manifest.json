@@ -954,14 +954,6 @@
       "kind": "plan",
       "slug": "50-jones"
     },
-    "plan:50-jones|assets/50-jones-turk.jpg": {
-      "bytes": 16467,
-      "displayWidth": 272,
-      "file": "plans/50-jones/50-jones-turk-223305d40a01.jpg",
-      "hash": "223305d40a010828ba0e1c1638b79172ab5d008c2bfd990ffeeec5536310ce66",
-      "kind": "plan",
-      "slug": "50-jones"
-    },
     "plan:50-jones|assets/50-jones-van-ness.jpg": {
       "bytes": 35118,
       "displayWidth": 272,
@@ -1179,42 +1171,42 @@
       "slug": "alchemy"
     },
     "plan:argenta|assets/argenta-plan-1.jpg": {
-      "bytes": 35323,
+      "bytes": 35059,
       "displayWidth": 272,
-      "file": "plans/argenta/argenta-plan-1-bb7ce07294ab.jpg",
-      "hash": "bb7ce07294ab7184309c37b8ce3488ec50afaaa65cd58239d598c68bace26e7d",
+      "file": "plans/argenta/argenta-plan-1-c24ffe532d16.jpg",
+      "hash": "c24ffe532d16adc7c123b80d401e6fe1d28bf9fc2b06553c4c798992c9e4e51f",
       "kind": "plan",
       "slug": "argenta"
     },
     "plan:argenta|assets/argenta-plan-10.jpg": {
-      "bytes": 36601,
+      "bytes": 36685,
       "displayWidth": 272,
-      "file": "plans/argenta/argenta-plan-10-b78fdfa0f267.jpg",
-      "hash": "b78fdfa0f267ff0a1cfd21c33735c6b57d7b0a63f967f788efb23fe515b390c5",
+      "file": "plans/argenta/argenta-plan-10-554d87392e41.jpg",
+      "hash": "554d87392e419f61863424ec9a0226b5bb1ea0f0d7df9a1e14d91c3bf0830b8d",
       "kind": "plan",
       "slug": "argenta"
     },
     "plan:argenta|assets/argenta-plan-4.jpg": {
-      "bytes": 38492,
+      "bytes": 38584,
       "displayWidth": 272,
-      "file": "plans/argenta/argenta-plan-4-45ad58ecc730.jpg",
-      "hash": "45ad58ecc7305fab036b2eff2e4d879018133958ee840f593b55340dd5b6fc52",
+      "file": "plans/argenta/argenta-plan-4-699b8775076c.jpg",
+      "hash": "699b8775076cc07772c081538c0b97afa7d11d5b9c83406e59db90c9e0c0c245",
       "kind": "plan",
       "slug": "argenta"
     },
     "plan:argenta|assets/argenta-plan-5.jpg": {
-      "bytes": 47207,
+      "bytes": 46997,
       "displayWidth": 272,
-      "file": "plans/argenta/argenta-plan-5-abb47774e21c.jpg",
-      "hash": "abb47774e21c86781c467053815ed086a85562a0ce8231ed92ae3d67e5ba1579",
+      "file": "plans/argenta/argenta-plan-5-08ed6b9af1cc.jpg",
+      "hash": "08ed6b9af1cc69b08745f61a3235f31cd909f855a03f0b6bb5cfe6c701675fda",
       "kind": "plan",
       "slug": "argenta"
     },
     "plan:argenta|assets/argenta-plan-6.jpg": {
-      "bytes": 41147,
+      "bytes": 40482,
       "displayWidth": 272,
-      "file": "plans/argenta/argenta-plan-6-e89a2935d775.jpg",
-      "hash": "e89a2935d775802f99b16f9fd8a34f780606137806f077c9a916ee1f201564cf",
+      "file": "plans/argenta/argenta-plan-6-8a6e0106addc.jpg",
+      "hash": "8a6e0106addc52e98df0ac85274889b233a03d4bd579b89a41f8602f03515ac4",
       "kind": "plan",
       "slug": "argenta"
     },
@@ -1223,6 +1215,14 @@
       "displayWidth": 272,
       "file": "plans/astella/astella-a11-31db71e5e68b.jpg",
       "hash": "31db71e5e68b128097abd0676385b9070498fcc85ae59eebdb22887524852516",
+      "kind": "plan",
+      "slug": "astella"
+    },
+    "plan:astella|assets/astella-a4.jpg": {
+      "bytes": 34599,
+      "displayWidth": 272,
+      "file": "plans/astella/astella-a4-f3b13f176063.jpg",
+      "hash": "f3b13f176063d76965611c3679c65a4b50f035647aabca95a860453561691ea3",
       "kind": "plan",
       "slug": "astella"
     },
@@ -1735,14 +1735,6 @@
       "displayWidth": 272,
       "file": "plans/channel-mission-bay/channel-b2m-f19525113e22.jpg",
       "hash": "f19525113e220bd05ff48dfe269f8999dfe41a1b0f6eb8dc653edb1887aa5846",
-      "kind": "plan",
-      "slug": "channel-mission-bay"
-    },
-    "plan:channel-mission-bay|assets/channel-b2v.jpg": {
-      "bytes": 49769,
-      "displayWidth": 272,
-      "file": "plans/channel-mission-bay/channel-b2v-d2ebf5870659.jpg",
-      "hash": "d2ebf58706596ec31f186ae82a82ba5a925bd700bbf2732a70a949ba87094d3d",
       "kind": "plan",
       "slug": "channel-mission-bay"
     },
@@ -2426,6 +2418,14 @@
       "kind": "plan",
       "slug": "mb360-701-china-basin"
     },
+    "plan:mission-bay-windsor|assets/mission-bay-windsor-a2.jpg": {
+      "bytes": 23576,
+      "displayWidth": 272,
+      "file": "plans/mission-bay-windsor/mission-bay-windsor-a2-f15235dc6405.jpg",
+      "hash": "f15235dc64053bca04ab3a4f1def7316c82ca68fd22028067bf88e1e03aab7d7",
+      "kind": "plan",
+      "slug": "mission-bay-windsor"
+    },
     "plan:mission-bay-windsor|assets/mission-bay-windsor-a8.jpg": {
       "bytes": 23723,
       "displayWidth": 272,
@@ -2559,14 +2559,6 @@
       "displayWidth": 272,
       "file": "plans/mosso-400-clementina/mosso-400-clementina-2ax-eb57767b6cb6.jpg",
       "hash": "eb57767b6cb6bcc3ee2e2b339a159887dbe1bc6533733873cd879764fc5ded83",
-      "kind": "plan",
-      "slug": "mosso-400-clementina"
-    },
-    "plan:mosso-400-clementina|assets/mosso-400-clementina-2v.jpg": {
-      "bytes": 39904,
-      "displayWidth": 272,
-      "file": "plans/mosso-400-clementina/mosso-400-clementina-2v-49a9a0e3c4ff.jpg",
-      "hash": "49a9a0e3c4ff12b5e0c8d85456cff35f64d8762814116a8d3ef0df14b18dcade",
       "kind": "plan",
       "slug": "mosso-400-clementina"
     },
@@ -2922,83 +2914,11 @@
       "kind": "plan",
       "slug": "potrero-1010-wedge"
     },
-    "plan:prism|assets/prism-a4.jpg": {
-      "bytes": 27591,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-a4-5051d57d99bf.jpg",
-      "hash": "5051d57d99bf7d737eb6a25787a30d34d1f30be58f477f85d2a3fb09d92d11b0",
-      "kind": "plan",
-      "slug": "prism"
-    },
-    "plan:prism|assets/prism-a7.jpg": {
-      "bytes": 26560,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-a7-bf9a5220feaf.jpg",
-      "hash": "bf9a5220feaf4fd6c00605f8231b3f82d5c0bff890873ecd885c8ad9fd0bb553",
-      "kind": "plan",
-      "slug": "prism"
-    },
-    "plan:prism|assets/prism-b3b.jpg": {
-      "bytes": 40991,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-b3b-262ae84f9f3e.jpg",
-      "hash": "262ae84f9f3e575c142bc4bb2371db71b73fd3fe240e12bc8b9e7fbbf5ddc36d",
-      "kind": "plan",
-      "slug": "prism"
-    },
-    "plan:prism|assets/prism-b5.jpg": {
-      "bytes": 39226,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-b5-378095a16b58.jpg",
-      "hash": "378095a16b58b052db51c28d644f492518579dfa0e7c6f3f670147a905d0cbf5",
-      "kind": "plan",
-      "slug": "prism"
-    },
     "plan:prism|assets/prism-b7.jpg": {
       "bytes": 28324,
       "displayWidth": 272,
       "file": "plans/prism/prism-b7-a38251f603da.jpg",
       "hash": "a38251f603daba73589f2ab0573a3c641454701a52d881bd12372cbc8e0584d1",
-      "kind": "plan",
-      "slug": "prism"
-    },
-    "plan:prism|assets/prism-b9.jpg": {
-      "bytes": 27875,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-b9-28115298ffbe.jpg",
-      "hash": "28115298ffbeccf508dad6103824bc0eeec4f3f366de8936170b70d350b3c239",
-      "kind": "plan",
-      "slug": "prism"
-    },
-    "plan:prism|assets/prism-c1.jpg": {
-      "bytes": 43458,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-c1-c7b77a809813.jpg",
-      "hash": "c7b77a809813f86494951baabc512c8ac337c3b842f6fc55c367ac45af802020",
-      "kind": "plan",
-      "slug": "prism"
-    },
-    "plan:prism|assets/prism-s1.jpg": {
-      "bytes": 22458,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-s1-1fe49be494ca.jpg",
-      "hash": "1fe49be494ca562f2543f7e70a9a42ada4222dbcd4bf4013dba24a3b694dd3ef",
-      "kind": "plan",
-      "slug": "prism"
-    },
-    "plan:prism|assets/prism-s2.jpg": {
-      "bytes": 32809,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-s2-c30da9f0dd51.jpg",
-      "hash": "c30da9f0dd51f8c54f85e67a32cf7e901668006e3e2ce009c3970366505fb73d",
-      "kind": "plan",
-      "slug": "prism"
-    },
-    "plan:prism|assets/prism-s4.jpg": {
-      "bytes": 17968,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-s4-66d955883b5e.jpg",
-      "hash": "66d955883b5e0f6f2ed33a6125403ade7357e94f9d7ee933b79c55f902990ef5",
       "kind": "plan",
       "slug": "prism"
     },
@@ -3195,58 +3115,58 @@
       "slug": "quincy"
     },
     "plan:sage-at-potrero|assets/sage-at-potrero-a1-1.jpg": {
-      "bytes": 43795,
+      "bytes": 43847,
       "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-a1-1-a4f020c01f8c.jpg",
-      "hash": "a4f020c01f8c55f290bbfb3a0372e981727da64619e31b2df2fbd45fe923f381",
+      "file": "plans/sage-at-potrero/sage-at-potrero-a1-1-3e0d64bcd790.jpg",
+      "hash": "3e0d64bcd79018af25784ced33963a32330bf6e4b77dc3272c6e4a94fd7e3429",
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
     "plan:sage-at-potrero|assets/sage-at-potrero-a10.jpg": {
-      "bytes": 36676,
+      "bytes": 36703,
       "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-a10-e56adb0c919d.jpg",
-      "hash": "e56adb0c919d1d6ab47f53783e6f642f1bfb9cf99a44802c1e098d7b589d9675",
+      "file": "plans/sage-at-potrero/sage-at-potrero-a10-f25cc8b9e88f.jpg",
+      "hash": "f25cc8b9e88f5cd0a2e6c82c628629a491b9d874aae9dcc4627aa1e9105b2d1c",
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
     "plan:sage-at-potrero|assets/sage-at-potrero-a5.jpg": {
-      "bytes": 44859,
+      "bytes": 44867,
       "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-a5-c12f2896b7cb.jpg",
-      "hash": "c12f2896b7cbb089eeadf63974d36d959ab0f244378eafcb3db680712bd3fe3b",
+      "file": "plans/sage-at-potrero/sage-at-potrero-a5-94895955b819.jpg",
+      "hash": "94895955b81926839806f4a5255b59b8551e18ad34cd4a63c733039b096420f9",
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
     "plan:sage-at-potrero|assets/sage-at-potrero-b1.jpg": {
-      "bytes": 34724,
+      "bytes": 34716,
       "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-b1-3e5aebfc1440.jpg",
-      "hash": "3e5aebfc1440fe4b1b0ab389ddb300f832c4a461b86a5ec7770166f338a9c6ca",
+      "file": "plans/sage-at-potrero/sage-at-potrero-b1-0113ee958394.jpg",
+      "hash": "0113ee958394fb03130b20344ab54642ad86d6bf6d904a98e129931162904c88",
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
     "plan:sage-at-potrero|assets/sage-at-potrero-b3-ph.jpg": {
-      "bytes": 34264,
+      "bytes": 34225,
       "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-b3-ph-95be7e9a65d8.jpg",
-      "hash": "95be7e9a65d8d00bff07ce1846cd63086e8ada046327768d6c53f270b84bbc97",
+      "file": "plans/sage-at-potrero/sage-at-potrero-b3-ph-b2de241d85a6.jpg",
+      "hash": "b2de241d85a6d740f9043510d0e90ba8cdebb953ed409199f6fe592961a61799",
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
     "plan:sage-at-potrero|assets/sage-at-potrero-b5-1.jpg": {
-      "bytes": 33106,
+      "bytes": 33058,
       "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-b5-1-69e86766b705.jpg",
-      "hash": "69e86766b705f6d3ac92ae60f08e9f37d6609c86dc69879b6604edea634db4f6",
+      "file": "plans/sage-at-potrero/sage-at-potrero-b5-1-de3b129a1e53.jpg",
+      "hash": "de3b129a1e53c85a83ef1e688f52ac07b672f44c539868aa2dff7087354867d6",
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
     "plan:sage-at-potrero|assets/sage-at-potrero-s1-1.jpg": {
-      "bytes": 42013,
+      "bytes": 41994,
       "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-s1-1-3250383f61b4.jpg",
-      "hash": "3250383f61b496e75d5c3c42a7395ac8ba78e7f49360357e90b35b68c419a730",
+      "file": "plans/sage-at-potrero/sage-at-potrero-s1-1-a63a89f81a3a.jpg",
+      "hash": "a63a89f81a3a288d111cee997e29f6d748d393421370a6136ae84e395f3c9356",
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
@@ -3287,14 +3207,6 @@
       "displayWidth": 272,
       "file": "plans/solaire/solaire-08-2527c2d86d7f.jpg",
       "hash": "2527c2d86d7f37f9ada3c02672cccbe5989b51669f042b544003ab95d7019858",
-      "kind": "plan",
-      "slug": "solaire"
-    },
-    "plan:solaire|assets/solaire-09.svg": {
-      "bytes": 15033,
-      "displayWidth": 272,
-      "file": "plans/solaire/solaire-09-a61c42467b05.jpg",
-      "hash": "a61c42467b05d49b940e50ec02dc9d981a1fde21ddf1c64c02c6ae57dc87f312",
       "kind": "plan",
       "slug": "solaire"
     },
@@ -3415,14 +3327,6 @@
       "displayWidth": 272,
       "file": "plans/spera/spera-a10-1837783074ca.jpg",
       "hash": "1837783074ca51d87bc369a06b88b1ac98fecfcbdefd52c0c7dfd6811f226ad7",
-      "kind": "plan",
-      "slug": "spera"
-    },
-    "plan:spera|assets/spera-b01.jpg": {
-      "bytes": 27807,
-      "displayWidth": 272,
-      "file": "plans/spera/spera-b01-adbc0d96b436.jpg",
-      "hash": "adbc0d96b4368a9987a31abbc783ca7f485662850a59288ca7bda42485b5c49a",
       "kind": "plan",
       "slug": "spera"
     },
@@ -3690,6 +3594,14 @@
       "kind": "plan",
       "slug": "the-george"
     },
+    "plan:the-george|assets/the-george-2c.jpg": {
+      "bytes": 12076,
+      "displayWidth": 272,
+      "file": "plans/the-george/the-george-2c-f23659cc1dba.jpg",
+      "hash": "f23659cc1dba68d596f38617a1562876d15e1af2ac82715c6d30f3c88938a27c",
+      "kind": "plan",
+      "slug": "the-george"
+    },
     "plan:the-george|assets/the-george-2d.jpg": {
       "bytes": 22506,
       "displayWidth": 272,
@@ -3855,6 +3767,14 @@
       "displayWidth": 272,
       "file": "plans/the-martin/the-martin-0x1-c-fa0ce4b7d02c.jpg",
       "hash": "fa0ce4b7d02c0bcdccb597a72b048f5c3f20a639fb19152b8fac391cff35ba55",
+      "kind": "plan",
+      "slug": "the-martin"
+    },
+    "plan:the-martin|assets/the-martin-2x2-f.jpg": {
+      "bytes": 33637,
+      "displayWidth": 272,
+      "file": "plans/the-martin/the-martin-2x2-f-b8dd7e7155fb.jpg",
+      "hash": "b8dd7e7155fbd2ac7ee9f63a689aae7ee3f0d58531d1ac33fce59bf49830bece",
       "kind": "plan",
       "slug": "the-martin"
     },
