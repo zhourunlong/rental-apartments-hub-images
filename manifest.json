@@ -208,6 +208,15 @@
       "kind": "map",
       "slug": "chorus"
     },
+    "map:duboce-apartments": {
+      "bytes": 33050,
+      "displayHeight": 222,
+      "displayWidth": 136,
+      "file": "maps/duboce-apartments-c94b3ea06a18.jpg",
+      "hash": "c94b3ea06a187879bc8a2c2c7b4d00816941a4d0c0b8e96e8eceddcbd513a3b4",
+      "kind": "map",
+      "slug": "duboce-apartments"
+    },
     "map:edgewater": {
       "bytes": 32950,
       "displayHeight": 222,
@@ -252,6 +261,15 @@
       "hash": "759ab19e17edb3f8f44b1c2968d3ff1ca67bdb10880aa58e6be3ed80b6a9ea38",
       "kind": "map",
       "slug": "konrad-on-the-park"
+    },
+    "map:lantern-lofts": {
+      "bytes": 33012,
+      "displayHeight": 222,
+      "displayWidth": 136,
+      "file": "maps/lantern-lofts-502f0e4db78a.jpg",
+      "hash": "502f0e4db78adc7f1c00d9a0ede4174da54924e5b33fe8febc9958eb467c419f",
+      "kind": "map",
+      "slug": "lantern-lofts"
     },
     "map:madelon": {
       "bytes": 33031,
@@ -379,6 +397,24 @@
       "kind": "map",
       "slug": "one-henry-adams-south"
     },
+    "map:potrero-1010-egg": {
+      "bytes": 32984,
+      "displayHeight": 222,
+      "displayWidth": 136,
+      "file": "maps/potrero-1010-egg-7c422eba98df.jpg",
+      "hash": "7c422eba98dfdf4fe7714332d94d687ce4d7ef2b07bfaa5ce589fa4073871a79",
+      "kind": "map",
+      "slug": "potrero-1010-egg"
+    },
+    "map:potrero-1010-wedge": {
+      "bytes": 32962,
+      "displayHeight": 222,
+      "displayWidth": 136,
+      "file": "maps/potrero-1010-wedge-06a7a811ee4a.jpg",
+      "hash": "06a7a811ee4a7b0643b170cf8ab813e6405c12bd4383d48e96d7fc9e41a3700e",
+      "kind": "map",
+      "slug": "potrero-1010-wedge"
+    },
     "map:prism": {
       "bytes": 33038,
       "displayHeight": 222,
@@ -396,6 +432,15 @@
       "hash": "27125c3b6b236c91ed7f20c1dd5062ef728dc712e8b665c4b2da0f5351a2a0ed",
       "kind": "map",
       "slug": "quincy"
+    },
+    "map:rincon-green": {
+      "bytes": 32983,
+      "displayHeight": 222,
+      "displayWidth": 136,
+      "file": "maps/rincon-green-499214893517.jpg",
+      "hash": "499214893517566914e7f92d7db175e9122a9c8c5e447fa64e43251d2c38b940",
+      "kind": "map",
+      "slug": "rincon-green"
     },
     "map:sage-at-potrero": {
       "bytes": 33003,
@@ -477,6 +522,15 @@
       "hash": "2149c03a1cb79c973e36b6f6ebc81def15667a47af7addce9ea413af74b8c72a",
       "kind": "map",
       "slug": "the-landing"
+    },
+    "map:the-mariposa": {
+      "bytes": 32927,
+      "displayHeight": 222,
+      "displayWidth": 136,
+      "file": "maps/the-mariposa-73b1c3916f10.jpg",
+      "hash": "73b1c3916f1089cb0e9690153989e160ca61347fab5a6c1d5560de2308687646",
+      "kind": "map",
+      "slug": "the-mariposa"
     },
     "map:the-martin": {
       "bytes": 32986,
@@ -1900,6 +1954,30 @@
       "kind": "plan",
       "slug": "chorus"
     },
+    "plan:duboce-apartments|assets/duboce-apartments-1a.svg": {
+      "bytes": 16929,
+      "displayWidth": 272,
+      "file": "plans/duboce-apartments/duboce-apartments-1a-f069c3d0f8fb.jpg",
+      "hash": "f069c3d0f8fbe037dac98670a30862c6861e869858b47b63ac12dffd5298ef4d",
+      "kind": "plan",
+      "slug": "duboce-apartments"
+    },
+    "plan:duboce-apartments|assets/duboce-apartments-1d.svg": {
+      "bytes": 19475,
+      "displayWidth": 272,
+      "file": "plans/duboce-apartments/duboce-apartments-1d-0ffbe65545e8.jpg",
+      "hash": "0ffbe65545e83ff6482bcfacfddde3b6baf552d985693bc36e3dd3ec1c205299",
+      "kind": "plan",
+      "slug": "duboce-apartments"
+    },
+    "plan:duboce-apartments|assets/duboce-apartments-2k.svg": {
+      "bytes": 27187,
+      "displayWidth": 272,
+      "file": "plans/duboce-apartments/duboce-apartments-2k-64b5091e698d.jpg",
+      "hash": "64b5091e698d6427a5413d8481af990e815cad7c85177026cc45414f97247bf8",
+      "kind": "plan",
+      "slug": "duboce-apartments"
+    },
     "plan:edgewater|assets/edgewater-a1a.jpg": {
       "bytes": 44622,
       "displayWidth": 272,
@@ -2771,6 +2849,78 @@
       "hash": "3a10ce15c717bf5b588fb290f18cff9c709727783d6b8f5cecb19bc64a842eca",
       "kind": "plan",
       "slug": "one-henry-adams-south"
+    },
+    "plan:potrero-1010-egg|assets/potrero-1010-egg-2-bedroom-c.jpg": {
+      "bytes": 31332,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-egg/potrero-1010-egg-2-bedroom-c-a29e1bca57c8.jpg",
+      "hash": "a29e1bca57c86531c2985dd83e85d5f936e2f16a8e4ea3055657da051abea67e",
+      "kind": "plan",
+      "slug": "potrero-1010-egg"
+    },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-1-bedroom-a3.jpg": {
+      "bytes": 36217,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-1-bedroom-a3-2d32dba3913d.jpg",
+      "hash": "2d32dba3913d33d8a2afcbe074f817ef876549815aadac303b41eac30faa32d0",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-1-bedroom-b.jpg": {
+      "bytes": 30812,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-1-bedroom-b-801a5eaf34a1.jpg",
+      "hash": "801a5eaf34a14a421236d8251af403d87c5b8318110a7523383b691a08e44357",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-1-bedroom-c-with-balcony.jpg": {
+      "bytes": 23402,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-1-bedroom-c-with-balcony-24bdfd75e9bb.jpg",
+      "hash": "24bdfd75e9bb8b485b36ee78359a76846933fb650b383e26bdcbb02123e4abb1",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-2-bedroom-a-with-balcony.jpg": {
+      "bytes": 32422,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-2-bedroom-a-with-balcony-83f62d0d4a0a.jpg",
+      "hash": "83f62d0d4a0ad386d8aa6a15aafd237f80221fb78dd6f20bb0a90c1d305bab77",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-2-bedroom-a.jpg": {
+      "bytes": 32821,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-2-bedroom-a-853c7ac497e4.jpg",
+      "hash": "853c7ac497e49bb25d995b375cdc8bff3a2be2df03ba943e649620a87d3173f8",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-2-bedroom-a4.jpg": {
+      "bytes": 31773,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-2-bedroom-a4-a7a4f43c2785.jpg",
+      "hash": "a7a4f43c27855e6ccce98c35067c3976f639c8db0fb103bafb61322838721d19",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-junior-1-bedroom-with-balcony.jpg": {
+      "bytes": 35061,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-junior-1-bedroom-with-balcony-026b2802826c.jpg",
+      "hash": "026b2802826c9e5ad1d3ef468bf8bdaaa8b865ade3d3715cfb24554bd05effa8",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-junior-1-bedroom.jpg": {
+      "bytes": 29572,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-junior-1-bedroom-034aeecb96cb.jpg",
+      "hash": "034aeecb96cbe47358c1b8a31e5caa03f4e1d660a4f54e23438f64fcf0946f7d",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
     },
     "plan:prism|assets/prism-a4.jpg": {
       "bytes": 27591,
@@ -3683,6 +3833,14 @@
       "hash": "20cb0687ef4d6b66cc50072189abf1fb4649c3954961a66c3a1772a2735bdd75",
       "kind": "plan",
       "slug": "the-landing"
+    },
+    "plan:the-mariposa|assets/the-mariposa-402-502.jpg": {
+      "bytes": 30177,
+      "displayWidth": 272,
+      "file": "plans/the-mariposa/the-mariposa-402-502-9b1731053981.jpg",
+      "hash": "9b17310539815ae90598c484e27629fac2ff4446c18fd818d2102426f8992f8c",
+      "kind": "plan",
+      "slug": "the-mariposa"
     },
     "plan:the-martin|assets/the-martin-0x1-a.jpg": {
       "bytes": 32232,
