@@ -505,6 +505,15 @@
       "kind": "map",
       "slug": "the-canyon"
     },
+    "map:the-gantry": {
+      "bytes": 32969,
+      "displayHeight": 222,
+      "displayWidth": 136,
+      "file": "maps/the-gantry-612e7b45cad5.jpg",
+      "hash": "612e7b45cad5e838386e73bfa7d9e46c442dedf2b6663276abcae57ccc8e60c8",
+      "kind": "map",
+      "slug": "the-gantry"
+    },
     "map:the-george": {
       "bytes": 32984,
       "displayHeight": 222,
@@ -2634,14 +2643,6 @@
       "kind": "plan",
       "slug": "mosso-900-folsom"
     },
-    "plan:mosso-900-folsom|assets/mosso-900-folsom-2j.jpg": {
-      "bytes": 27886,
-      "displayWidth": 272,
-      "file": "plans/mosso-900-folsom/mosso-900-folsom-2j-8ee1090f5f68.jpg",
-      "hash": "8ee1090f5f683174be28df6e1ee1a2a9b9a69d000d8e4456a52f0eb27f048c80",
-      "kind": "plan",
-      "slug": "mosso-900-folsom"
-    },
     "plan:mosso-900-folsom|assets/mosso-900-folsom-2p-ground.jpg": {
       "bytes": 33393,
       "displayWidth": 272,
@@ -3207,6 +3208,14 @@
       "displayWidth": 272,
       "file": "plans/solaire/solaire-08-2527c2d86d7f.jpg",
       "hash": "2527c2d86d7f37f9ada3c02672cccbe5989b51669f042b544003ab95d7019858",
+      "kind": "plan",
+      "slug": "solaire"
+    },
+    "plan:solaire|assets/solaire-09.svg": {
+      "bytes": 15033,
+      "displayWidth": 272,
+      "file": "plans/solaire/solaire-09-a61c42467b05.jpg",
+      "hash": "a61c42467b05d49b940e50ec02dc9d981a1fde21ddf1c64c02c6ae57dc87f312",
       "kind": "plan",
       "slug": "solaire"
     },
