@@ -683,34 +683,34 @@
       "slug": "333-fremont"
     },
     "plan:340-fremont|assets/340-1brq.jpg": {
-      "bytes": 31870,
+      "bytes": 31852,
       "displayWidth": 272,
-      "file": "plans/340-fremont/340-1brq-199fe4047bcf.jpg",
-      "hash": "199fe4047bcf854330a7d5d22dea789bbcfed4e5a41aa3f32d162fc42a70b2ae",
+      "file": "plans/340-fremont/340-1brq-f1e1c573868d.jpg",
+      "hash": "f1e1c573868df1e696b970a9c78c3c6b8bfb323b133204e5044025133a2db601",
       "kind": "plan",
       "slug": "340-fremont"
     },
     "plan:340-fremont|assets/340-2brr.jpg": {
-      "bytes": 32047,
+      "bytes": 32040,
       "displayWidth": 272,
-      "file": "plans/340-fremont/340-2brr-6bdc21e4c168.jpg",
-      "hash": "6bdc21e4c16861c4acea11cf8632779abf369956dade002385f95c63e79a9cea",
+      "file": "plans/340-fremont/340-2brr-87981e87a8aa.jpg",
+      "hash": "87981e87a8aa08b3e9cd23d4665f227d7950e2f75c8a673f2ff59b3b3600c329",
       "kind": "plan",
       "slug": "340-fremont"
     },
     "plan:340-fremont|assets/340-studiom.jpg": {
-      "bytes": 30950,
+      "bytes": 30877,
       "displayWidth": 272,
-      "file": "plans/340-fremont/340-studiom-11dc0aba931c.jpg",
-      "hash": "11dc0aba931cfe071ca5889714ef5f82e4223a3562471d48d28fd3c211066a3e",
+      "file": "plans/340-fremont/340-studiom-f5fe83a2f9aa.jpg",
+      "hash": "f5fe83a2f9aac849fc3940379b48b877a10ac803311c3b5cf7c9e58a433c5e48",
       "kind": "plan",
       "slug": "340-fremont"
     },
     "plan:340-fremont|assets/340-studion.jpg": {
-      "bytes": 33056,
+      "bytes": 33033,
       "displayWidth": 272,
-      "file": "plans/340-fremont/340-studion-69e75b0f63f0.jpg",
-      "hash": "69e75b0f63f0ffd860ab4122bb36d9f9b5c1f01cba2e46dbbd5e3f5bf0530010",
+      "file": "plans/340-fremont/340-studion-0e07c99f2d87.jpg",
+      "hash": "0e07c99f2d8706d988550ca0149c76ef0155655afba40f7c591ea920f0c37b96",
       "kind": "plan",
       "slug": "340-fremont"
     },
@@ -1674,6 +1674,14 @@
       "kind": "plan",
       "slug": "brick-iron-lofts"
     },
+    "plan:channel-mission-bay|assets/channel-a1a.jpg": {
+      "bytes": 61185,
+      "displayWidth": 272,
+      "file": "plans/channel-mission-bay/channel-a1a-d87f5afa3da9.jpg",
+      "hash": "d87f5afa3da92c0757f05469372302e539d79a20621f1d173b8c8db43744e6a9",
+      "kind": "plan",
+      "slug": "channel-mission-bay"
+    },
     "plan:channel-mission-bay|assets/channel-a1d.jpg": {
       "bytes": 53710,
       "displayWidth": 272,
@@ -1714,19 +1722,19 @@
       "kind": "plan",
       "slug": "channel-mission-bay"
     },
+    "plan:channel-mission-bay|assets/channel-a1s.jpg": {
+      "bytes": 59112,
+      "displayWidth": 272,
+      "file": "plans/channel-mission-bay/channel-a1s-656936e72a59.jpg",
+      "hash": "656936e72a59b6fcb48c1aeeb5ac7fc14820981236b5601df479c7eb5463b1aa",
+      "kind": "plan",
+      "slug": "channel-mission-bay"
+    },
     "plan:channel-mission-bay|assets/channel-b2e.jpg": {
       "bytes": 56795,
       "displayWidth": 272,
       "file": "plans/channel-mission-bay/channel-b2e-359154546306.jpg",
       "hash": "359154546306701dc33826f853e19b5dddc338597f70db14851b9c47f7b37385",
-      "kind": "plan",
-      "slug": "channel-mission-bay"
-    },
-    "plan:channel-mission-bay|assets/channel-b2h.jpg": {
-      "bytes": 52113,
-      "displayWidth": 272,
-      "file": "plans/channel-mission-bay/channel-b2h-4979f5a421ea.jpg",
-      "hash": "4979f5a421ea54b49b021af4fc3abfcf6667ad161c69b69e23591f69eefa6fe6",
       "kind": "plan",
       "slug": "channel-mission-bay"
     },
@@ -2050,14 +2058,6 @@
       "kind": "plan",
       "slug": "fifteen-fifty"
     },
-    "plan:fifteen-fifty|assets/fifteen-fifty-06-12-25.jpg": {
-      "bytes": 43397,
-      "displayWidth": 272,
-      "file": "plans/fifteen-fifty/fifteen-fifty-06-12-25-852bf1ba2f5a.jpg",
-      "hash": "852bf1ba2f5a06ae80c895e60ed5cc5b21f206cae5d65844240535f7d8ee0961",
-      "kind": "plan",
-      "slug": "fifteen-fifty"
-    },
     "plan:fifteen-fifty|assets/fifteen-fifty-07-12-32.jpg": {
       "bytes": 19510,
       "displayWidth": 272,
@@ -2255,6 +2255,14 @@
       "displayWidth": 272,
       "file": "plans/konrad-on-the-park/konrad-on-the-park-2c-374363cb7cae.jpg",
       "hash": "374363cb7cae0a37281af357b189bbc7ccb1a44da0fb2a14a3506ee34c48ae93",
+      "kind": "plan",
+      "slug": "konrad-on-the-park"
+    },
+    "plan:konrad-on-the-park|assets/konrad-on-the-park-2d-penthouse-w-balcony.jpg": {
+      "bytes": 30138,
+      "displayWidth": 272,
+      "file": "plans/konrad-on-the-park/konrad-on-the-park-2d-penthouse-w-balcony-7b4e2a4e473c.jpg",
+      "hash": "7b4e2a4e473ca5e530be67406ae278d61e7e06344785e7ca0f2f44315171f79f",
       "kind": "plan",
       "slug": "konrad-on-the-park"
     },
@@ -2466,14 +2474,6 @@
       "kind": "plan",
       "slug": "modera-rincon-hill"
     },
-    "plan:modera-rincon-hill|assets/modera-b10.jpg": {
-      "bytes": 31923,
-      "displayWidth": 272,
-      "file": "plans/modera-rincon-hill/modera-b10-06d6ec3ed354.jpg",
-      "hash": "06d6ec3ed35486125caa2f7c6a7aee954c36cd754ce56e985cbae19a083a46d8",
-      "kind": "plan",
-      "slug": "modera-rincon-hill"
-    },
     "plan:modera-rincon-hill|assets/modera-ph1.jpg": {
       "bytes": 22586,
       "displayWidth": 272,
@@ -2658,14 +2658,6 @@
       "kind": "plan",
       "slug": "nema"
     },
-    "plan:nema|assets/nema-1-b2.jpg": {
-      "bytes": 37089,
-      "displayWidth": 272,
-      "file": "plans/nema/nema-1-b2-a1af53c75899.jpg",
-      "hash": "a1af53c75899ce077baae8cffe132517cc8e6256dd2d6afd9cec46ddd19f5808",
-      "kind": "plan",
-      "slug": "nema"
-    },
     "plan:nema|assets/nema-1-e.jpg": {
       "bytes": 27869,
       "displayWidth": 272,
@@ -2727,14 +2719,6 @@
       "displayWidth": 272,
       "file": "plans/nema/nema-1-z-92d0ab3b7595.jpg",
       "hash": "92d0ab3b75953927078622f2e1926cc1a5cf64dbe0b22501ed315f36a0e6d468",
-      "kind": "plan",
-      "slug": "nema"
-    },
-    "plan:nema|assets/nema-2-d2.jpg": {
-      "bytes": 30134,
-      "displayWidth": 272,
-      "file": "plans/nema/nema-2-d2-62f425f76553.jpg",
-      "hash": "62f425f7655377a570c00f32ea0527c5d495481d26fa467cd9450229bb2e45b6",
       "kind": "plan",
       "slug": "nema"
     },
@@ -3218,6 +3202,14 @@
       "kind": "plan",
       "slug": "solaire"
     },
+    "plan:solaire|assets/solaire-10.svg": {
+      "bytes": 26338,
+      "displayWidth": 272,
+      "file": "plans/solaire/solaire-10-f011c784c83e.jpg",
+      "hash": "f011c784c83e6c2b5b36c7103b2c19fb5de3a8a18adbded65606be0990930d8e",
+      "kind": "plan",
+      "slug": "solaire"
+    },
     "plan:solaire|assets/solaire-11.svg": {
       "bytes": 23371,
       "displayWidth": 272,
@@ -3233,14 +3225,6 @@
       "hash": "2628aab30ea8ba118ad6313005788fe40ad167ce33086707711982d1f7b3ed77",
       "kind": "plan",
       "slug": "solaire"
-    },
-    "plan:soma-at-788|assets/soma-at-788-a1.jpg": {
-      "bytes": 66767,
-      "displayWidth": 272,
-      "file": "plans/soma-at-788/soma-at-788-a1-3ea64eaa8424.jpg",
-      "hash": "3ea64eaa84242d0b93e5796ef42912784939aa351e7e866e02b3612994dc57eb",
-      "kind": "plan",
-      "slug": "soma-at-788"
     },
     "plan:soma-at-788|assets/soma-at-788-a4.jpg": {
       "bytes": 81191,
@@ -3826,14 +3810,6 @@
       "kind": "plan",
       "slug": "the-paramount"
     },
-    "plan:the-paramount|assets/paramount-p.jpg": {
-      "bytes": 20989,
-      "displayWidth": 272,
-      "file": "plans/the-paramount/paramount-p-4dabd67ffded.jpg",
-      "hash": "4dabd67ffded2eb62a7b0982ab6fabc6a6a5da1fa2ef091569b9f478a7213b16",
-      "kind": "plan",
-      "slug": "the-paramount"
-    },
     "plan:trinity-place-1177-market|assets/trinity-place-1177-market-1-bed-1-bath-a.jpg": {
       "bytes": 50130,
       "displayWidth": 272,
@@ -4250,6 +4226,14 @@
       "kind": "plan",
       "slug": "windsor-dogpatch"
     },
+    "plan:windsor-dogpatch|assets/windsor-dogpatch-b7.jpg": {
+      "bytes": 24232,
+      "displayWidth": 272,
+      "file": "plans/windsor-dogpatch/windsor-dogpatch-b7-992b0e1674ec.jpg",
+      "hash": "992b0e1674ec3430352b61bfbdc4ac34a13745b2c00fdb67a625cf4180d6653c",
+      "kind": "plan",
+      "slug": "windsor-dogpatch"
+    },
     "plan:windsor-dogpatch|assets/windsor-dogpatch-s1.jpg": {
       "bytes": 13329,
       "displayWidth": 272,
@@ -4271,6 +4255,14 @@
       "displayWidth": 272,
       "file": "plans/windsor-dogpatch/windsor-dogpatch-s8-3050ae581215.jpg",
       "hash": "3050ae581215cb8d39d1dbdadee53bf3ba1ba2a8351cab5adff5b803c2d7698d",
+      "kind": "plan",
+      "slug": "windsor-dogpatch"
+    },
+    "plan:windsor-dogpatch|assets/windsor-dogpatch-s9.jpg": {
+      "bytes": 14309,
+      "displayWidth": 272,
+      "file": "plans/windsor-dogpatch/windsor-dogpatch-s9-220dc3ebcaa4.jpg",
+      "hash": "220dc3ebcaa471d989daf2d9f0b7330d5d9f3322b7655c99e4b62c67c89effe5",
       "kind": "plan",
       "slug": "windsor-dogpatch"
     }
