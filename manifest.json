@@ -802,6 +802,14 @@
       "kind": "plan",
       "slug": "388-beale"
     },
+    "plan:399-fremont|assets/399-a1b.jpg": {
+      "bytes": 44880,
+      "displayWidth": 272,
+      "file": "plans/399-fremont/399-a1b-04a308e078aa.jpg",
+      "hash": "04a308e078aa59e014facfe2d76f4fc781bb951d66c7cdcbf05d5eaf785cf830",
+      "kind": "plan",
+      "slug": "399-fremont"
+    },
     "plan:399-fremont|assets/399-a1d.jpg": {
       "bytes": 39306,
       "displayWidth": 272,
@@ -1055,6 +1063,14 @@
       "displayWidth": 272,
       "file": "plans/923-folsom/923-folsom-a04-c3d403970f0e.jpg",
       "hash": "c3d403970f0e9b0025d1003d266ffadd377f538767fec64fc2a21771544bdcb5",
+      "kind": "plan",
+      "slug": "923-folsom"
+    },
+    "plan:923-folsom|assets/923-folsom-a06.jpg": {
+      "bytes": 44677,
+      "displayWidth": 272,
+      "file": "plans/923-folsom/923-folsom-a06-9f05775d5237.jpg",
+      "hash": "9f05775d5237b6c88f80a3b5307619c6c2dcb4e71f3211cb74120cd402ad5895",
       "kind": "plan",
       "slug": "923-folsom"
     },
@@ -1618,6 +1634,14 @@
       "kind": "plan",
       "slug": "avery-450"
     },
+    "plan:avery-450|assets/avery-450-12-12-19.jpg": {
+      "bytes": 45347,
+      "displayWidth": 272,
+      "file": "plans/avery-450/avery-450-12-12-19-e1b0c951b109.jpg",
+      "hash": "e1b0c951b1095698270a1ab9b2bd5903334e9e2eb19a71a7a533e4a9251d743c",
+      "kind": "plan",
+      "slug": "avery-450"
+    },
     "plan:brick-iron-lofts|assets/brick-iron-lofts-0x1-a.jpg": {
       "bytes": 37170,
       "displayWidth": 272,
@@ -2010,6 +2034,14 @@
       "kind": "plan",
       "slug": "edgewater"
     },
+    "plan:fifteen-fifty|assets/fifteen-fifty-01-12-18.jpg": {
+      "bytes": 21122,
+      "displayWidth": 272,
+      "file": "plans/fifteen-fifty/fifteen-fifty-01-12-18-8753723ea316.jpg",
+      "hash": "8753723ea3167a44c7f20b09215e131b225ba9926b19b63b5c161e13e50a4331",
+      "kind": "plan",
+      "slug": "fifteen-fifty"
+    },
     "plan:fifteen-fifty|assets/fifteen-fifty-02-26-32.jpg": {
       "bytes": 29970,
       "displayWidth": 272,
@@ -2055,6 +2087,14 @@
       "displayWidth": 272,
       "file": "plans/fifteen-fifty/fifteen-fifty-04-33-39-8c607da0b74d.jpg",
       "hash": "8c607da0b74dee0fb8e3b093b9d3314cceea3f79214bbf94f5a9b989dd9ce40a",
+      "kind": "plan",
+      "slug": "fifteen-fifty"
+    },
+    "plan:fifteen-fifty|assets/fifteen-fifty-05-16-22.jpg": {
+      "bytes": 30080,
+      "displayWidth": 272,
+      "file": "plans/fifteen-fifty/fifteen-fifty-05-16-22-b29bae699f9c.jpg",
+      "hash": "b29bae699f9cc9412bb88e855f2d240c82b7404e2a6d78c1cbca82af5949b63a",
       "kind": "plan",
       "slug": "fifteen-fifty"
     },
@@ -2295,14 +2335,6 @@
       "displayWidth": 272,
       "file": "plans/madelon/madelon-b5-ef4f1646cbec.jpg",
       "hash": "ef4f1646cbec1303b0c3c91147fd58f4ac6da3e01b58d0732df31858fff8ac45",
-      "kind": "plan",
-      "slug": "madelon"
-    },
-    "plan:madelon|assets/madelon-pdr-l2.jpg": {
-      "bytes": 19858,
-      "displayWidth": 272,
-      "file": "plans/madelon/madelon-pdr-l2-8f1828f29969.jpg",
-      "hash": "8f1828f299692b8c93bafe212ecb8ee6089a3918ba14bc3041accb0b4cb1248b",
       "kind": "plan",
       "slug": "madelon"
     },
@@ -2722,6 +2754,14 @@
       "kind": "plan",
       "slug": "nema"
     },
+    "plan:nema|assets/nema-2-d2.jpg": {
+      "bytes": 30134,
+      "displayWidth": 272,
+      "file": "plans/nema/nema-2-d2-62f425f76553.jpg",
+      "hash": "62f425f7655377a570c00f32ea0527c5d495481d26fa467cd9450229bb2e45b6",
+      "kind": "plan",
+      "slug": "nema"
+    },
     "plan:nema|assets/nema-s-a2.jpg": {
       "bytes": 44875,
       "displayWidth": 272,
@@ -2785,6 +2825,22 @@
       "hash": "6030e467d7ccfa6f12c5367af2dda839bfca4b35e44bac1f4869bc9dabe64750",
       "kind": "plan",
       "slug": "o-m-dogpatch-m"
+    },
+    "plan:olume|assets/olume-a1.jpg": {
+      "bytes": 52629,
+      "displayWidth": 272,
+      "file": "plans/olume/olume-a1-7ce82bdbe814.jpg",
+      "hash": "7ce82bdbe8146bf6fbb755ccecb51fe28ca7e66840907e9ce697d84bf5409794",
+      "kind": "plan",
+      "slug": "olume"
+    },
+    "plan:olume|assets/olume-a2d.jpg": {
+      "bytes": 30558,
+      "displayWidth": 272,
+      "file": "plans/olume/olume-a2d-7a659bfabd42.jpg",
+      "hash": "7a659bfabd42b94bc59ff88cfcc53acef5962b7444d875a8c02bf2588ccdc47b",
+      "kind": "plan",
+      "slug": "olume"
     },
     "plan:olume|assets/olume-a7.jpg": {
       "bytes": 33234,
@@ -3375,14 +3431,6 @@
       "displayWidth": 272,
       "file": "plans/the-brady/the-brady-a1-2f533c7e4b4d.jpg",
       "hash": "2f533c7e4b4d7e93fd4708808182616f3ad020d6692786ef623ee3faeeafddfd",
-      "kind": "plan",
-      "slug": "the-brady"
-    },
-    "plan:the-brady|assets/the-brady-a2.svg": {
-      "bytes": 38512,
-      "displayWidth": 272,
-      "file": "plans/the-brady/the-brady-a2-a32cc50d4df8.jpg",
-      "hash": "a32cc50d4df8a2d6451d76e4c3a963f9b7cc87a3b011f8434c06a71303ab7f16",
       "kind": "plan",
       "slug": "the-brady"
     },
@@ -4135,14 +4183,6 @@
       "displayWidth": 272,
       "file": "plans/verde/verde-a08-a185eea7baf4.jpg",
       "hash": "a185eea7baf456a606bfd1e3ed56bea35c0b5310b57b41a2504da4c962821c08",
-      "kind": "plan",
-      "slug": "verde"
-    },
-    "plan:verde|assets/verde-a10.jpg": {
-      "bytes": 43602,
-      "displayWidth": 272,
-      "file": "plans/verde/verde-a10-0994105a23b1.jpg",
-      "hash": "0994105a23b1f0ba9130221981b86dfb43fc6daa8193e7c07bf2badb138a00e2",
       "kind": "plan",
       "slug": "verde"
     },
