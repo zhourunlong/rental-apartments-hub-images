@@ -804,6 +804,14 @@
       "kind": "plan",
       "slug": "388-beale"
     },
+    "plan:388-beale|assets/388-b25ph.jpg": {
+      "bytes": 34655,
+      "displayWidth": 272,
+      "file": "plans/388-beale/388-b25ph-7d9328bc26b2.jpg",
+      "hash": "7d9328bc26b212d4c9b7039cbd9f5477e0fea912a11af9fd83cec9065dba86a2",
+      "kind": "plan",
+      "slug": "388-beale"
+    },
     "plan:388-beale|assets/388-b2b.jpg": {
       "bytes": 48110,
       "displayWidth": 272,
@@ -1236,6 +1244,14 @@
       "kind": "plan",
       "slug": "500-folsom"
     },
+    "plan:500-folsom|assets/500-skylinesunset.jpg": {
+      "bytes": 26091,
+      "displayWidth": 272,
+      "file": "plans/500-folsom/500-skylinesunset-f37d3289bfd7.jpg",
+      "hash": "f37d3289bfd72a1dd62daec3773d5e6a7857bbb59a2073d3356a0feb9a9ae516",
+      "kind": "plan",
+      "slug": "500-folsom"
+    },
     "plan:500-folsom|assets/500-sunset.jpg": {
       "bytes": 23598,
       "displayWidth": 272,
@@ -1289,14 +1305,6 @@
       "displayWidth": 272,
       "file": "plans/923-folsom/923-folsom-a12-5500d28e04d1.jpg",
       "hash": "5500d28e04d122f3a3c48810a4b4fc5affb12d129cd1470eb65d774902b424cb",
-      "kind": "plan",
-      "slug": "923-folsom"
-    },
-    "plan:923-folsom|assets/923-folsom-b09.jpg": {
-      "bytes": 44082,
-      "displayWidth": 272,
-      "file": "plans/923-folsom/923-folsom-b09-f0377586341d.jpg",
-      "hash": "f0377586341d95726cc7313c2df0a0437a928a117480d37db28ccb14bbd4d6c5",
       "kind": "plan",
       "slug": "923-folsom"
     },
@@ -1492,6 +1500,14 @@
       "kind": "plan",
       "slug": "astella"
     },
+    "plan:astella|assets/astella-s5.jpg": {
+      "bytes": 19940,
+      "displayWidth": 272,
+      "file": "plans/astella/astella-s5-87d8d40216a4.jpg",
+      "hash": "87d8d40216a42695f4e9897eeb19ad8d677797a76458cf73ae22166b4758d90f",
+      "kind": "plan",
+      "slug": "astella"
+    },
     "plan:ava-55-ninth|assets/ava-55-ninth-a1.jpg": {
       "bytes": 26412,
       "displayWidth": 272,
@@ -1524,14 +1540,6 @@
       "kind": "plan",
       "slug": "ava-55-ninth"
     },
-    "plan:ava-55-ninth|assets/ava-55-ninth-b2-946sq.jpg": {
-      "bytes": 37270,
-      "displayWidth": 272,
-      "file": "plans/ava-55-ninth/ava-55-ninth-b2-946sq-18bc4b619036.jpg",
-      "hash": "18bc4b61903664c1a0ac146bcee089e3bc003be1e4524d47a18c97e93eb3aeb5",
-      "kind": "plan",
-      "slug": "ava-55-ninth"
-    },
     "plan:ava-55-ninth|assets/ava-55-ninth-b4.jpg": {
       "bytes": 28064,
       "displayWidth": 272,
@@ -1539,22 +1547,6 @@
       "hash": "24c9c037ce417bb654e6bbb29cd181f0d6119cc204f2a57d8550087b879bab1a",
       "kind": "plan",
       "slug": "ava-55-ninth"
-    },
-    "plan:ava-55-ninth|assets/ava-55-ninth-b6.jpg": {
-      "bytes": 43178,
-      "displayWidth": 272,
-      "file": "plans/ava-55-ninth/ava-55-ninth-b6-f07bea4f40d4.jpg",
-      "hash": "f07bea4f40d4afe160f3328eea2fb34e0f304750974b047cf024142c8627ab7d",
-      "kind": "plan",
-      "slug": "ava-55-ninth"
-    },
-    "plan:avalon-dogpatch|assets/avalon-dogpatch-a1-566sf.jpg": {
-      "bytes": 37538,
-      "displayWidth": 272,
-      "file": "plans/avalon-dogpatch/avalon-dogpatch-a1-566sf-17f5e1c647c4.jpg",
-      "hash": "17f5e1c647c40256a28f52c3cfc8cb7594d7afba16bd5061a7e7f0b9a8f09b85",
-      "kind": "plan",
-      "slug": "avalon-dogpatch"
     },
     "plan:avalon-dogpatch|assets/avalon-dogpatch-a2-597-mir.jpg": {
       "bytes": 42003,
@@ -1564,11 +1556,11 @@
       "kind": "plan",
       "slug": "avalon-dogpatch"
     },
-    "plan:avalon-dogpatch|assets/avalon-dogpatch-a3-648sf.jpg": {
-      "bytes": 40272,
+    "plan:avalon-dogpatch|assets/avalon-dogpatch-a4-667.jpg": {
+      "bytes": 56900,
       "displayWidth": 272,
-      "file": "plans/avalon-dogpatch/avalon-dogpatch-a3-648sf-2baabc05fbff.jpg",
-      "hash": "2baabc05fbffd48bad199203af98a0b7e652d6346589644de754d61f40670e8d",
+      "file": "plans/avalon-dogpatch/avalon-dogpatch-a4-667-c6f131f6727b.jpg",
+      "hash": "c6f131f6727b69f90546a2068e6ca8441eec3c376d92e1cc770b1a07a6c9b3d3",
       "kind": "plan",
       "slug": "avalon-dogpatch"
     },
@@ -1652,6 +1644,22 @@
       "kind": "plan",
       "slug": "avalon-dogpatch"
     },
+    "plan:avalon-dogpatch|assets/avalon-dogpatch-s6-524sf-mir.jpg": {
+      "bytes": 40771,
+      "displayWidth": 272,
+      "file": "plans/avalon-dogpatch/avalon-dogpatch-s6-524sf-mir-8a3e24bf11f6.jpg",
+      "hash": "8a3e24bf11f657fde037088c5e69a300b75e2c97e4bd06d0c0f604fa61b4f956",
+      "kind": "plan",
+      "slug": "avalon-dogpatch"
+    },
+    "plan:avalon-dogpatch|assets/avalon-dogpatch-s6-524sf.jpg": {
+      "bytes": 43494,
+      "displayWidth": 272,
+      "file": "plans/avalon-dogpatch/avalon-dogpatch-s6-524sf-5b591120c901.jpg",
+      "hash": "5b591120c901db5ad9f0c23915ada9dfd92035117818afd588f8d5c18ab6324f",
+      "kind": "plan",
+      "slug": "avalon-dogpatch"
+    },
     "plan:avalon-dogpatch|assets/avalon-dogpatch-s6s-524sf.jpg": {
       "bytes": 38114,
       "displayWidth": 272,
@@ -1676,27 +1684,19 @@
       "kind": "plan",
       "slug": "avalon-hayes-valley"
     },
-    "plan:avalon-mission-bay-phase-1|assets/avalon-mission-bay-phase-1-a1.jpg": {
-      "bytes": 73394,
+    "plan:avalon-mission-bay-phase-1|assets/avalon-mission-bay-phase-1-a20.jpg": {
+      "bytes": 48151,
       "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-1/avalon-mission-bay-phase-1-a1-a51db483a258.jpg",
-      "hash": "a51db483a25891bd26590e6b439ce1bf999aa123d914e6cc4d61d2e8a3c8402f",
+      "file": "plans/avalon-mission-bay-phase-1/avalon-mission-bay-phase-1-a20-9987360649ad.jpg",
+      "hash": "9987360649ad428a7961b0ef1926d1e1918c488ddbf5c0836bd194042bed7f18",
       "kind": "plan",
       "slug": "avalon-mission-bay-phase-1"
     },
-    "plan:avalon-mission-bay-phase-1|assets/avalon-mission-bay-phase-1-a22-401.jpg": {
-      "bytes": 40815,
+    "plan:avalon-mission-bay-phase-1|assets/avalon-mission-bay-phase-1-b1.jpg": {
+      "bytes": 58656,
       "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-1/avalon-mission-bay-phase-1-a22-401-ae60875fdbe8.jpg",
-      "hash": "ae60875fdbe8f1462674c5abc15d9a4253b5f2fed4238f76092259a7eaeb292f",
-      "kind": "plan",
-      "slug": "avalon-mission-bay-phase-1"
-    },
-    "plan:avalon-mission-bay-phase-1|assets/avalon-mission-bay-phase-1-b2.jpg": {
-      "bytes": 59004,
-      "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-1/avalon-mission-bay-phase-1-b2-526890859acc.jpg",
-      "hash": "526890859acc92ccddc2f84a98ccd6f1849c909d1e11fe2dd0da7663b48b3c5c",
+      "file": "plans/avalon-mission-bay-phase-1/avalon-mission-bay-phase-1-b1-3bc37670b499.jpg",
+      "hash": "3bc37670b499ad9be5811cdb11952094f1b3939523f28abb7b6c9a5a6326065d",
       "kind": "plan",
       "slug": "avalon-mission-bay-phase-1"
     },
@@ -1708,19 +1708,19 @@
       "kind": "plan",
       "slug": "avalon-mission-bay-phase-2"
     },
-    "plan:avalon-mission-bay-phase-2|assets/avalon-mission-bay-phase-2-a29.jpg": {
-      "bytes": 46129,
-      "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-2/avalon-mission-bay-phase-2-a29-1b1ee493b0fb.jpg",
-      "hash": "1b1ee493b0fb1dd3e2455863a06f6d34db4c9f7f7adaff5a3885d712f4fbaef2",
-      "kind": "plan",
-      "slug": "avalon-mission-bay-phase-2"
-    },
     "plan:avalon-mission-bay-phase-2|assets/avalon-mission-bay-phase-2-b11.jpg": {
       "bytes": 46386,
       "displayWidth": 272,
       "file": "plans/avalon-mission-bay-phase-2/avalon-mission-bay-phase-2-b11-a8cbe8c1be73.jpg",
       "hash": "a8cbe8c1be7392b6571efb4e17e2df04620cea046c3694e0fefdc58896cc8247",
+      "kind": "plan",
+      "slug": "avalon-mission-bay-phase-2"
+    },
+    "plan:avalon-mission-bay-phase-2|assets/avalon-mission-bay-phase-2-b16.jpg": {
+      "bytes": 52645,
+      "displayWidth": 272,
+      "file": "plans/avalon-mission-bay-phase-2/avalon-mission-bay-phase-2-b16-9a2a07b696f7.jpg",
+      "hash": "9a2a07b696f79a06374d5ccaf9ce50770156f41e3b3739b5f1d2318e0aa68462",
       "kind": "plan",
       "slug": "avalon-mission-bay-phase-2"
     },
@@ -1748,6 +1748,22 @@
       "kind": "plan",
       "slug": "avalon-mission-bay-phase-3"
     },
+    "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-a2ch.jpg": {
+      "bytes": 30464,
+      "displayWidth": 272,
+      "file": "plans/avalon-mission-bay-phase-3/avalon-mission-bay-phase-3-a2ch-b9069221847f.jpg",
+      "hash": "b9069221847faa9dd8135ea39cb7854d3b9f081f7fe2be057b4886aea63f8321",
+      "kind": "plan",
+      "slug": "avalon-mission-bay-phase-3"
+    },
+    "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-a3-h.jpg": {
+      "bytes": 57590,
+      "displayWidth": 272,
+      "file": "plans/avalon-mission-bay-phase-3/avalon-mission-bay-phase-3-a3-h-e50e1036f814.jpg",
+      "hash": "e50e1036f8149ab4f658489d454fe3cc9705c4a4107a29c65abb40c284cae5e3",
+      "kind": "plan",
+      "slug": "avalon-mission-bay-phase-3"
+    },
     "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-a3-m.jpg": {
       "bytes": 51878,
       "displayWidth": 272,
@@ -1772,27 +1788,11 @@
       "kind": "plan",
       "slug": "avalon-mission-bay-phase-3"
     },
-    "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-b2-h.jpg": {
-      "bytes": 51903,
+    "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-b2-l.jpg": {
+      "bytes": 54700,
       "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-3/avalon-mission-bay-phase-3-b2-h-3b68188e9c09.jpg",
-      "hash": "3b68188e9c092407740eb8f9ae201799f9ea2560ab16ff181f19e6122dd97d78",
-      "kind": "plan",
-      "slug": "avalon-mission-bay-phase-3"
-    },
-    "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-b2-m.jpg": {
-      "bytes": 51599,
-      "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-3/avalon-mission-bay-phase-3-b2-m-edc5566791c9.jpg",
-      "hash": "edc5566791c9b051a25389b9940e741c1d9b11540189ef752975a3f10a42a86c",
-      "kind": "plan",
-      "slug": "avalon-mission-bay-phase-3"
-    },
-    "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-b4-1250.jpg": {
-      "bytes": 51544,
-      "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-3/avalon-mission-bay-phase-3-b4-1250-1fbaae42d345.jpg",
-      "hash": "1fbaae42d345c26c3e759a8c9c7f64cf6ac5fe4151f8fe254d3f71cf3ee7a6d0",
+      "file": "plans/avalon-mission-bay-phase-3/avalon-mission-bay-phase-3-b2-l-bf0888b158f8.jpg",
+      "hash": "bf0888b158f84fdd75744660c0e704f9bddc92e2b2cb30e4732510b8bf68d700",
       "kind": "plan",
       "slug": "avalon-mission-bay-phase-3"
     },
@@ -1801,6 +1801,14 @@
       "displayWidth": 272,
       "file": "plans/avalon-mission-bay-phase-3/avalon-mission-bay-phase-3-bm4-b5b3bbf4bfda.jpg",
       "hash": "b5b3bbf4bfda5834190bd9d08f3fc2abda08cd5334dcd8ecda060e13150829c2",
+      "kind": "plan",
+      "slug": "avalon-mission-bay-phase-3"
+    },
+    "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-s1-m.jpg": {
+      "bytes": 55295,
+      "displayWidth": 272,
+      "file": "plans/avalon-mission-bay-phase-3/avalon-mission-bay-phase-3-s1-m-8ca1837f8665.jpg",
+      "hash": "8ca1837f8665c4c3d2ed7416e76cbde08a77d275cfe67292217a47d541ae24a2",
       "kind": "plan",
       "slug": "avalon-mission-bay-phase-3"
     },
@@ -1996,14 +2004,6 @@
       "kind": "plan",
       "slug": "chorus"
     },
-    "plan:chorus|assets/chorus-1-u.jpg": {
-      "bytes": 24128,
-      "displayWidth": 272,
-      "file": "plans/chorus/chorus-1-u-de5a54c06f11.jpg",
-      "hash": "de5a54c06f11d0c641e8269607df35f455bca1dbd1f2b789cd3dd05701bf6647",
-      "kind": "plan",
-      "slug": "chorus"
-    },
     "plan:chorus|assets/chorus-1-w.jpg": {
       "bytes": 20609,
       "displayWidth": 272,
@@ -2156,14 +2156,6 @@
       "kind": "plan",
       "slug": "edgewater"
     },
-    "plan:edgewater|assets/edgewater-a1c.jpg": {
-      "bytes": 46697,
-      "displayWidth": 272,
-      "file": "plans/edgewater/edgewater-a1c-0e6b489a649c.jpg",
-      "hash": "0e6b489a649c12ac36a6bbe2c500ee9056497ca433f92db24e00d9de70f68777",
-      "kind": "plan",
-      "slug": "edgewater"
-    },
     "plan:edgewater|assets/edgewater-b2a2.jpg": {
       "bytes": 46228,
       "displayWidth": 272,
@@ -2249,6 +2241,14 @@
       "displayWidth": 272,
       "file": "plans/fifteen-fifty/fifteen-fifty-05-16-22-a43358a65920.jpg",
       "hash": "a43358a6592097ddc5f5a525a7140fa03061c971678702dea126a8c466818512",
+      "kind": "plan",
+      "slug": "fifteen-fifty"
+    },
+    "plan:fifteen-fifty|assets/fifteen-fifty-05-33-39.jpg": {
+      "bytes": 27997,
+      "displayWidth": 272,
+      "file": "plans/fifteen-fifty/fifteen-fifty-05-33-39-b6fbf2bf5ef3.jpg",
+      "hash": "b6fbf2bf5ef368a3a041ee63ee54456031c266ab258720e731fa5e786a452f5d",
       "kind": "plan",
       "slug": "fifteen-fifty"
     },
@@ -2436,6 +2436,14 @@
       "kind": "plan",
       "slug": "hq"
     },
+    "plan:hq|assets/hq-b2a.jpg": {
+      "bytes": 54016,
+      "displayWidth": 272,
+      "file": "plans/hq/hq-b2a-880c6c9d8e82.jpg",
+      "hash": "880c6c9d8e82497749925e5c33f61e02003051410d0ec9ea169efac561f0e01f",
+      "kind": "plan",
+      "slug": "hq"
+    },
     "plan:hq|assets/hq-b2f.jpg": {
       "bytes": 50383,
       "displayWidth": 272,
@@ -2540,14 +2548,6 @@
       "kind": "plan",
       "slug": "isle-house"
     },
-    "plan:isle-house|assets/isle-house-2-bed-2-bath-i.jpg": {
-      "bytes": 29116,
-      "displayWidth": 272,
-      "file": "plans/isle-house/isle-house-2-bed-2-bath-i-599ac46b2d31.jpg",
-      "hash": "599ac46b2d3160e8bf228ec62410da5c90f77a73c25d0bad0720782a798671e8",
-      "kind": "plan",
-      "slug": "isle-house"
-    },
     "plan:isle-house|assets/isle-house-2-bed-2-bath-k2.jpg": {
       "bytes": 33582,
       "displayWidth": 272,
@@ -2569,14 +2569,6 @@
       "displayWidth": 272,
       "file": "plans/isle-house/isle-house-2-bed-2-bath-l-w-2b-3846887806b2.jpg",
       "hash": "3846887806b23deee0155f00293007dd442e77ea9330c0e06525e9d4baaad42a",
-      "kind": "plan",
-      "slug": "isle-house"
-    },
-    "plan:isle-house|assets/isle-house-2-bed-2-bath-m.jpg": {
-      "bytes": 42471,
-      "displayWidth": 272,
-      "file": "plans/isle-house/isle-house-2-bed-2-bath-m-bed5831e36a5.jpg",
-      "hash": "bed5831e36a57a14f7ef5f3b32bf0ee9575fa96a8f7d4eb3e8a25f22ef8caebb",
       "kind": "plan",
       "slug": "isle-house"
     },
@@ -2684,14 +2676,6 @@
       "kind": "plan",
       "slug": "konrad-on-the-park"
     },
-    "plan:konrad-on-the-park|assets/konrad-on-the-park-1s.jpg": {
-      "bytes": 30492,
-      "displayWidth": 272,
-      "file": "plans/konrad-on-the-park/konrad-on-the-park-1s-0e16f8e19951.jpg",
-      "hash": "0e16f8e199519d8c22551f522eab1800284477c9bc32897c7e745438d328f42d",
-      "kind": "plan",
-      "slug": "konrad-on-the-park"
-    },
     "plan:konrad-on-the-park|assets/konrad-on-the-park-1t.jpg": {
       "bytes": 19805,
       "displayWidth": 272,
@@ -2753,6 +2737,14 @@
       "displayWidth": 272,
       "file": "plans/mason-on-mariposa/mason-on-mariposa-masonfp-117-e9cb89a095cf.jpg",
       "hash": "e9cb89a095cf978a24f8d8c4e95978bc206c75b71ae134f85e699954c3cc1d2c",
+      "kind": "plan",
+      "slug": "mason-on-mariposa"
+    },
+    "plan:mason-on-mariposa|assets/mason-on-mariposa-masonfp-15.jpg": {
+      "bytes": 37135,
+      "displayWidth": 272,
+      "file": "plans/mason-on-mariposa/mason-on-mariposa-masonfp-15-a3add18b4e74.jpg",
+      "hash": "a3add18b4e74c19549c6ada94717a464ac18974b93869b4a81a0c3c8c7f07ccd",
       "kind": "plan",
       "slug": "mason-on-mariposa"
     },
@@ -3276,6 +3268,14 @@
       "kind": "plan",
       "slug": "one-henry-adams-north"
     },
+    "plan:one-henry-adams-north|assets/one-henry-adams-north-1-bedroom-jb.jpg": {
+      "bytes": 32720,
+      "displayWidth": 272,
+      "file": "plans/one-henry-adams-north/one-henry-adams-north-1-bedroom-jb-dd7ec3c69f8d.jpg",
+      "hash": "dd7ec3c69f8da7f03899c64f29dcdbd8754b5fac299b87f835ece0b3ebfe1ce4",
+      "kind": "plan",
+      "slug": "one-henry-adams-north"
+    },
     "plan:one-henry-adams-north|assets/one-henry-adams-north-studio-a.jpg": {
       "bytes": 39842,
       "displayWidth": 272,
@@ -3300,27 +3300,19 @@
       "kind": "plan",
       "slug": "one-henry-adams-south"
     },
-    "plan:potrero-1010-egg|assets/potrero-1010-egg-2-bedroom-c.jpg": {
-      "bytes": 31332,
+    "plan:potrero-1010-egg|assets/potrero-1010-egg-2-bedroom-d.jpg": {
+      "bytes": 32508,
       "displayWidth": 272,
-      "file": "plans/potrero-1010-egg/potrero-1010-egg-2-bedroom-c-a29e1bca57c8.jpg",
-      "hash": "a29e1bca57c86531c2985dd83e85d5f936e2f16a8e4ea3055657da051abea67e",
+      "file": "plans/potrero-1010-egg/potrero-1010-egg-2-bedroom-d-66d26073cf8c.jpg",
+      "hash": "66d26073cf8c1c2b07848230f9ef6313ba10cff8f5cbe909d9b7f4dee2fc2917",
       "kind": "plan",
       "slug": "potrero-1010-egg"
     },
-    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-1-bedroom-a3.jpg": {
-      "bytes": 36217,
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-1-bedroom-a1.jpg": {
+      "bytes": 31778,
       "displayWidth": 272,
-      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-1-bedroom-a3-2d32dba3913d.jpg",
-      "hash": "2d32dba3913d33d8a2afcbe074f817ef876549815aadac303b41eac30faa32d0",
-      "kind": "plan",
-      "slug": "potrero-1010-wedge"
-    },
-    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-1-bedroom-b.jpg": {
-      "bytes": 30812,
-      "displayWidth": 272,
-      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-1-bedroom-b-801a5eaf34a1.jpg",
-      "hash": "801a5eaf34a14a421236d8251af403d87c5b8318110a7523383b691a08e44357",
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-1-bedroom-a1-1c62af8e8467.jpg",
+      "hash": "1c62af8e84679f559d5f3fad170f8cdfe77fc2220f666969012f86e8703fbdbf",
       "kind": "plan",
       "slug": "potrero-1010-wedge"
     },
@@ -3356,19 +3348,11 @@
       "kind": "plan",
       "slug": "potrero-1010-wedge"
     },
-    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-junior-1-bedroom-with-balcony.jpg": {
-      "bytes": 35061,
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-2-bedroom-a5-with-patio.jpg": {
+      "bytes": 36106,
       "displayWidth": 272,
-      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-junior-1-bedroom-with-balcony-026b2802826c.jpg",
-      "hash": "026b2802826c9e5ad1d3ef468bf8bdaaa8b865ade3d3715cfb24554bd05effa8",
-      "kind": "plan",
-      "slug": "potrero-1010-wedge"
-    },
-    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-junior-1-bedroom.jpg": {
-      "bytes": 29572,
-      "displayWidth": 272,
-      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-junior-1-bedroom-034aeecb96cb.jpg",
-      "hash": "034aeecb96cbe47358c1b8a31e5caa03f4e1d660a4f54e23438f64fcf0946f7d",
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-2-bedroom-a5-with-patio-8fe640569639.jpg",
+      "hash": "8fe640569639abb85833e1302ac0a96d4d29effc64325ad6a490d69625d6fdfa",
       "kind": "plan",
       "slug": "potrero-1010-wedge"
     },
@@ -3652,6 +3636,14 @@
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
+    "plan:sage-at-potrero|assets/sage-at-potrero-a6.jpg": {
+      "bytes": 41676,
+      "displayWidth": 272,
+      "file": "plans/sage-at-potrero/sage-at-potrero-a6-d6fb276498de.jpg",
+      "hash": "d6fb276498de537518ae4102e46049146caca90af558e98a4dda854a227afae2",
+      "kind": "plan",
+      "slug": "sage-at-potrero"
+    },
     "plan:sage-at-potrero|assets/sage-at-potrero-b1.jpg": {
       "bytes": 34716,
       "displayWidth": 272,
@@ -3660,27 +3652,11 @@
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
-    "plan:sage-at-potrero|assets/sage-at-potrero-b3-ph.jpg": {
-      "bytes": 34225,
-      "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-b3-ph-b2de241d85a6.jpg",
-      "hash": "b2de241d85a6d740f9043510d0e90ba8cdebb953ed409199f6fe592961a61799",
-      "kind": "plan",
-      "slug": "sage-at-potrero"
-    },
     "plan:sage-at-potrero|assets/sage-at-potrero-b5-1.jpg": {
       "bytes": 33058,
       "displayWidth": 272,
       "file": "plans/sage-at-potrero/sage-at-potrero-b5-1-de3b129a1e53.jpg",
       "hash": "de3b129a1e53c85a83ef1e688f52ac07b672f44c539868aa2dff7087354867d6",
-      "kind": "plan",
-      "slug": "sage-at-potrero"
-    },
-    "plan:sage-at-potrero|assets/sage-at-potrero-s1-1.jpg": {
-      "bytes": 41994,
-      "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-s1-1-a63a89f81a3a.jpg",
-      "hash": "a63a89f81a3a288d111cee997e29f6d748d393421370a6136ae84e395f3c9356",
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
@@ -3721,14 +3697,6 @@
       "displayWidth": 272,
       "file": "plans/solaire/solaire-08-2527c2d86d7f.jpg",
       "hash": "2527c2d86d7f37f9ada3c02672cccbe5989b51669f042b544003ab95d7019858",
-      "kind": "plan",
-      "slug": "solaire"
-    },
-    "plan:solaire|assets/solaire-09.svg": {
-      "bytes": 15033,
-      "displayWidth": 272,
-      "file": "plans/solaire/solaire-09-a61c42467b05.jpg",
-      "hash": "a61c42467b05d49b940e50ec02dc9d981a1fde21ddf1c64c02c6ae57dc87f312",
       "kind": "plan",
       "slug": "solaire"
     },
@@ -3892,14 +3860,6 @@
       "kind": "plan",
       "slug": "strata-mission-bay"
     },
-    "plan:strata-mission-bay|assets/strata-b1.jpg": {
-      "bytes": 31990,
-      "displayWidth": 272,
-      "file": "plans/strata-mission-bay/strata-b1-c92bd7876ca1.jpg",
-      "hash": "c92bd7876ca11656d32d154d889a11b2b2a2680da16684f7685fc1e715e5c979",
-      "kind": "plan",
-      "slug": "strata-mission-bay"
-    },
     "plan:strata-mission-bay|assets/strata-c.jpg": {
       "bytes": 31325,
       "displayWidth": 272,
@@ -4057,22 +4017,6 @@
       "displayWidth": 272,
       "file": "plans/the-canyon/canyon-c24-97eeb5694f0e.jpg",
       "hash": "97eeb5694f0e3e96e5577936ee48f8346eb365cc8426c3e12ab249f57ad359d0",
-      "kind": "plan",
-      "slug": "the-canyon"
-    },
-    "plan:the-canyon|assets/canyon-c49.jpg": {
-      "bytes": 19801,
-      "displayWidth": 272,
-      "file": "plans/the-canyon/canyon-c49-c658944746b7.jpg",
-      "hash": "c658944746b7c8a3414551b1b45a923663c255d72b123eb0a3904eea2899c331",
-      "kind": "plan",
-      "slug": "the-canyon"
-    },
-    "plan:the-canyon|assets/canyon-c53.jpg": {
-      "bytes": 30365,
-      "displayWidth": 272,
-      "file": "plans/the-canyon/canyon-c53-578afad21fca.jpg",
-      "hash": "578afad21fcad25e64559f20661148ab70022e54f992684fec6d1e5d69d941d2",
       "kind": "plan",
       "slug": "the-canyon"
     },
@@ -4252,14 +4196,6 @@
       "kind": "plan",
       "slug": "the-landing"
     },
-    "plan:the-landing|assets/the-landing-b22.jpg": {
-      "bytes": 17206,
-      "displayWidth": 272,
-      "file": "plans/the-landing/the-landing-b22-1168c9c45cbe.jpg",
-      "hash": "1168c9c45cbe089ae74b5557f904bf894a97e607059a9b2c482991c25ae5a1c8",
-      "kind": "plan",
-      "slug": "the-landing"
-    },
     "plan:the-landing|assets/the-landing-b23.jpg": {
       "bytes": 18281,
       "displayWidth": 272,
@@ -4363,14 +4299,6 @@
       "hash": "af98349d1ceb55c4471f259e271905db861bed1027aac247c042aa44a7d7e07b",
       "kind": "plan",
       "slug": "trinity-place-1177-market"
-    },
-    "plan:trinity-place-1188-mission|assets/trinity-place-1188-mission-1-bed-c.jpg": {
-      "bytes": 17596,
-      "displayWidth": 272,
-      "file": "plans/trinity-place-1188-mission/trinity-place-1188-mission-1-bed-c-5fc996678834.jpg",
-      "hash": "5fc996678834e0cd0ac39415f25b9859edcc56f1e122c5cb87f10d2bbd00a602",
-      "kind": "plan",
-      "slug": "trinity-place-1188-mission"
     },
     "plan:trinity-place-1188-mission|assets/trinity-place-1188-mission-1-bed-jr-b.jpg": {
       "bytes": 9515,
@@ -4644,14 +4572,6 @@
       "kind": "plan",
       "slug": "verde"
     },
-    "plan:verde|assets/verde-a05.jpg": {
-      "bytes": 36956,
-      "displayWidth": 272,
-      "file": "plans/verde/verde-a05-b930126865f5.jpg",
-      "hash": "b930126865f5f78fb5e3ab8ab6920be34e7f8e75ffcf11a333b6d3d81636798b",
-      "kind": "plan",
-      "slug": "verde"
-    },
     "plan:verde|assets/verde-a06.jpg": {
       "bytes": 38362,
       "displayWidth": 272,
@@ -4700,19 +4620,19 @@
       "kind": "plan",
       "slug": "verde"
     },
+    "plan:verde|assets/verde-b13.jpg": {
+      "bytes": 24138,
+      "displayWidth": 272,
+      "file": "plans/verde/verde-b13-4d260c6726a5.jpg",
+      "hash": "4d260c6726a531c8e814e88954bff0eaabeb91c611dd34e17db0fbb9b17cdf48",
+      "kind": "plan",
+      "slug": "verde"
+    },
     "plan:verde|assets/verde-s02.jpg": {
       "bytes": 29591,
       "displayWidth": 272,
       "file": "plans/verde/verde-s02-70caef042fde.jpg",
       "hash": "70caef042fdef0ab910bea71cb621c7e5421b4322d73f89605432b9a98275c4e",
-      "kind": "plan",
-      "slug": "verde"
-    },
-    "plan:verde|assets/verde-s05.jpg": {
-      "bytes": 42680,
-      "displayWidth": 272,
-      "file": "plans/verde/verde-s05-5853240350c7.jpg",
-      "hash": "5853240350c75f90a8514ed7100703b9d938cd58e486a6c5b8ba1809f23e070d",
       "kind": "plan",
       "slug": "verde"
     },
@@ -4769,14 +4689,6 @@
       "displayWidth": 272,
       "file": "plans/windsor-dogpatch/windsor-dogpatch-s6-d5a1661be553.jpg",
       "hash": "d5a1661be553503544efba173bc74468e762de619fa7efec300dab5ebe30c0e3",
-      "kind": "plan",
-      "slug": "windsor-dogpatch"
-    },
-    "plan:windsor-dogpatch|assets/windsor-dogpatch-s8.jpg": {
-      "bytes": 14647,
-      "displayWidth": 272,
-      "file": "plans/windsor-dogpatch/windsor-dogpatch-s8-3050ae581215.jpg",
-      "hash": "3050ae581215cb8d39d1dbdadee53bf3ba1ba2a8351cab5adff5b803c2d7698d",
       "kind": "plan",
       "slug": "windsor-dogpatch"
     },
