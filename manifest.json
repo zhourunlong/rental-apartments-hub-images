@@ -1228,14 +1228,6 @@
       "kind": "plan",
       "slug": "500-folsom"
     },
-    "plan:500-folsom|assets/500-skylinesunset.jpg": {
-      "bytes": 26091,
-      "displayWidth": 272,
-      "file": "plans/500-folsom/500-skylinesunset-f37d3289bfd7.jpg",
-      "hash": "f37d3289bfd72a1dd62daec3773d5e6a7857bbb59a2073d3356a0feb9a9ae516",
-      "kind": "plan",
-      "slug": "500-folsom"
-    },
     "plan:500-folsom|assets/500-sunset.jpg": {
       "bytes": 23598,
       "displayWidth": 272,
@@ -1401,14 +1393,6 @@
       "displayWidth": 272,
       "file": "plans/astella/astella-a4-29fc1b560ccc.jpg",
       "hash": "29fc1b560cccae384c30a1f1f5d95c730a5ec1a24e41af56be3f00134615bbef",
-      "kind": "plan",
-      "slug": "astella"
-    },
-    "plan:astella|assets/astella-a7.jpg": {
-      "bytes": 24323,
-      "displayWidth": 272,
-      "file": "plans/astella/astella-a7-2bb4877ae6e0.jpg",
-      "hash": "2bb4877ae6e0165c6c9c99876b1d767ce5e6ae8d5f3ac530b0df02c9dda8b831",
       "kind": "plan",
       "slug": "astella"
     },
@@ -1849,22 +1833,6 @@
       "displayWidth": 272,
       "file": "plans/channel-mission-bay/channel-a1s-656936e72a59.jpg",
       "hash": "656936e72a59b6fcb48c1aeeb5ac7fc14820981236b5601df479c7eb5463b1aa",
-      "kind": "plan",
-      "slug": "channel-mission-bay"
-    },
-    "plan:channel-mission-bay|assets/channel-b2h.jpg": {
-      "bytes": 52113,
-      "displayWidth": 272,
-      "file": "plans/channel-mission-bay/channel-b2h-4979f5a421ea.jpg",
-      "hash": "4979f5a421ea54b49b021af4fc3abfcf6667ad161c69b69e23591f69eefa6fe6",
-      "kind": "plan",
-      "slug": "channel-mission-bay"
-    },
-    "plan:channel-mission-bay|assets/channel-b2m.jpg": {
-      "bytes": 53194,
-      "displayWidth": 272,
-      "file": "plans/channel-mission-bay/channel-b2m-f19525113e22.jpg",
-      "hash": "f19525113e220bd05ff48dfe269f8999dfe41a1b0f6eb8dc653edb1887aa5846",
       "kind": "plan",
       "slug": "channel-mission-bay"
     },
@@ -2412,14 +2380,6 @@
       "kind": "plan",
       "slug": "isle-house"
     },
-    "plan:isle-house|assets/isle-house-1-bed-1-bath-b2.jpg": {
-      "bytes": 35033,
-      "displayWidth": 272,
-      "file": "plans/isle-house/isle-house-1-bed-1-bath-b2-70ad285c289b.jpg",
-      "hash": "70ad285c289b7f0169228b075ac83efae69cbe3d62014ddf529a563d86c30651",
-      "kind": "plan",
-      "slug": "isle-house"
-    },
     "plan:isle-house|assets/isle-house-1-bed-1-bath-c2.jpg": {
       "bytes": 30520,
       "displayWidth": 272,
@@ -2729,6 +2689,14 @@
       "displayWidth": 272,
       "file": "plans/mason-on-mariposa/mason-on-mariposa-masonfp-39-0826fde21351.jpg",
       "hash": "0826fde2135160831d862e4b263a487accf9fdf789faa5de524781d1d66232ec",
+      "kind": "plan",
+      "slug": "mason-on-mariposa"
+    },
+    "plan:mason-on-mariposa|assets/mason-on-mariposa-masonfp-62.jpg": {
+      "bytes": 43436,
+      "displayWidth": 272,
+      "file": "plans/mason-on-mariposa/mason-on-mariposa-masonfp-62-99798fc2ef6f.jpg",
+      "hash": "99798fc2ef6fc5e9c598da61695eae1d689259d20f549b77258aaa21d111c60c",
       "kind": "plan",
       "slug": "mason-on-mariposa"
     },
@@ -3132,14 +3100,6 @@
       "kind": "plan",
       "slug": "nema"
     },
-    "plan:nema|assets/nema-s-a2.jpg": {
-      "bytes": 44875,
-      "displayWidth": 272,
-      "file": "plans/nema/nema-s-a2-0954f64fc48e.jpg",
-      "hash": "0954f64fc48e556fc6a60a5ab78b89b4c89c783c11f33a646c702f37e9ca7205",
-      "kind": "plan",
-      "slug": "nema"
-    },
     "plan:nema|assets/nema-s-a6.jpg": {
       "bytes": 38590,
       "displayWidth": 272,
@@ -3153,6 +3113,14 @@
       "displayWidth": 272,
       "file": "plans/nema/nema-s-a8-ea2eda26f3ce.jpg",
       "hash": "ea2eda26f3ce5457b4f8a61c4605a072a115929f37441a7bb5d72c53dde637d6",
+      "kind": "plan",
+      "slug": "nema"
+    },
+    "plan:nema|assets/nema-s-b2.jpg": {
+      "bytes": 30642,
+      "displayWidth": 272,
+      "file": "plans/nema/nema-s-b2-970e975f3c74.jpg",
+      "hash": "970e975f3c74a109c7f8a1b45673a555b0418aaf80eab7cfcfa2a3204b63234d",
       "kind": "plan",
       "slug": "nema"
     },
@@ -3276,6 +3244,14 @@
       "kind": "plan",
       "slug": "potrero-1010-egg"
     },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-1-bedroom-a.jpg": {
+      "bytes": 33325,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-1-bedroom-a-e25b1a7cf7ce.jpg",
+      "hash": "e25b1a7cf7ced1c5b2044c444e32bd28ac1e3e1d3fd6e9fa4e57764ae24e85e7",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
     "plan:potrero-1010-wedge|assets/potrero-1010-wedge-1-bedroom-a1.jpg": {
       "bytes": 31778,
       "displayWidth": 272,
@@ -3393,14 +3369,6 @@
       "displayWidth": 272,
       "file": "plans/prism/prism-s4-66d955883b5e.jpg",
       "hash": "66d955883b5e0f6f2ed33a6125403ade7357e94f9d7ee933b79c55f902990ef5",
-      "kind": "plan",
-      "slug": "prism"
-    },
-    "plan:prism|assets/prism-s6.jpg": {
-      "bytes": 35824,
-      "displayWidth": 272,
-      "file": "plans/prism/prism-s6-c6614b1723a8.jpg",
-      "hash": "c6614b1723a8afb70163d5f56d07bca848f794c39271cf9563995377dc615fd5",
       "kind": "plan",
       "slug": "prism"
     },
@@ -4140,14 +4108,6 @@
       "kind": "plan",
       "slug": "the-landing"
     },
-    "plan:the-landing|assets/the-landing-b23.jpg": {
-      "bytes": 18281,
-      "displayWidth": 272,
-      "file": "plans/the-landing/the-landing-b23-b64ed585351f.jpg",
-      "hash": "b64ed585351f59631b175022b0b7bbb0bfce890d026642652724f3a5ba0164ff",
-      "kind": "plan",
-      "slug": "the-landing"
-    },
     "plan:the-landing|assets/the-landing-b5.jpg": {
       "bytes": 16791,
       "displayWidth": 272,
@@ -4233,14 +4193,6 @@
       "displayWidth": 272,
       "file": "plans/the-paramount/paramount-n-59a8e7c7c2ad.jpg",
       "hash": "59a8e7c7c2adc561cb80fcb66876f9533af3c203a3b7ab123086894ae3c94585",
-      "kind": "plan",
-      "slug": "the-paramount"
-    },
-    "plan:the-paramount|assets/paramount-r.jpg": {
-      "bytes": 23159,
-      "displayWidth": 272,
-      "file": "plans/the-paramount/paramount-r-b2885501a221.jpg",
-      "hash": "b2885501a221d9470e30cb9c78ae0c17a2fce89b85790d4caf5680bc35c976fc",
       "kind": "plan",
       "slug": "the-paramount"
     },
