@@ -2,38 +2,38 @@
   "extentHash": "2c824f67ab15",
   "images": {
     "map:188-octavia": {
-      "bytes": 20604,
+      "bytes": 20595,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/188-octavia-2b693165677e.jpg",
-      "hash": "2b693165677e9d49b5bd1ad4c7fa3c14c9fd86004e2882bc37851aedf88c2ab6",
+      "file": "maps/188-octavia-6e5554496ed7.jpg",
+      "hash": "6e5554496ed73dc2cae91c553c9dd71e57945cf2428ce741132f4655339d41bd",
       "kind": "map",
       "slug": "188-octavia"
     },
     "map:333-fremont": {
-      "bytes": 20521,
+      "bytes": 20520,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/333-fremont-25a1be4e1c94.jpg",
-      "hash": "25a1be4e1c940a63a1c7abf2780f796d2c6c4f2c720660d4127199d4b74a544e",
+      "file": "maps/333-fremont-0a68f6dbefd2.jpg",
+      "hash": "0a68f6dbefd2311177b59660de600bdf4da5dcdd1129adaeeaa8706722bbd172",
       "kind": "map",
       "slug": "333-fremont"
     },
     "map:340-fremont": {
-      "bytes": 20541,
+      "bytes": 20551,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/340-fremont-ebcf528d1953.jpg",
-      "hash": "ebcf528d195376b4fa895652307a63886097b10b875b36f46b7d2040dc016a50",
+      "file": "maps/340-fremont-1b360f36a053.jpg",
+      "hash": "1b360f36a0531e44d84a5b46f99f9ff214ccb44e54f34980cd7b71e36de83d41",
       "kind": "map",
       "slug": "340-fremont"
     },
     "map:38-dolores": {
-      "bytes": 20568,
+      "bytes": 20574,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/38-dolores-34d89e5f4303.jpg",
-      "hash": "34d89e5f4303f1c43772d9dd2a9b94c6f10b274ae7c7d8fa170c9bf61fa96569",
+      "file": "maps/38-dolores-756b8c7117ae.jpg",
+      "hash": "756b8c7117ae20867802313b861baf1b611e566af85a77d42c41127655d7aa88",
       "kind": "map",
       "slug": "38-dolores"
     },
@@ -41,251 +41,251 @@
       "bytes": 20567,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/388-beale-cac236627f84.jpg",
-      "hash": "cac236627f84c55a444815a92b4f60483e8c9da8097e9294816ab49e722fbfb1",
+      "file": "maps/388-beale-b8bbb3421fb8.jpg",
+      "hash": "b8bbb3421fb8f9d692326c729de21130193b94e25c59ef81ddc956ca22301658",
       "kind": "map",
       "slug": "388-beale"
     },
     "map:399-fremont": {
-      "bytes": 20571,
+      "bytes": 20585,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/399-fremont-7c6de2d94d28.jpg",
-      "hash": "7c6de2d94d28528122828551543044c1a5be561c09cee8e0307f8cf2414b2b4f",
+      "file": "maps/399-fremont-d5c89b26afed.jpg",
+      "hash": "d5c89b26afedc74ba6a34e23e5033f7e65b63ff77383c7a4250904b165b14dec",
       "kind": "map",
       "slug": "399-fremont"
     },
     "map:490-avenue-of-the-palms": {
-      "bytes": 20481,
+      "bytes": 20490,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/490-avenue-of-the-palms-f2e47c24c1a5.jpg",
-      "hash": "f2e47c24c1a5a6a57bd4027c1668cddd2e1bb13798a89a4380e13e4aa461369d",
+      "file": "maps/490-avenue-of-the-palms-18b2fc5fc065.jpg",
+      "hash": "18b2fc5fc0657b4eb4f628e086e6ef7abf2723da97e919c80f44f2360c6f26a3",
       "kind": "map",
       "slug": "490-avenue-of-the-palms"
     },
     "map:50-jones": {
-      "bytes": 20573,
+      "bytes": 20571,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/50-jones-da58ac8466e2.jpg",
-      "hash": "da58ac8466e2d7fd7cd97ebcfd09e992cc6a2cfea6fe9ed866a6e3efa8c61e9b",
+      "file": "maps/50-jones-ffc1d18546c5.jpg",
+      "hash": "ffc1d18546c508632a04133f919fd432cba471b77535a941d13103dc79ba7481",
       "kind": "map",
       "slug": "50-jones"
     },
     "map:500-folsom": {
-      "bytes": 20567,
+      "bytes": 20566,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/500-folsom-309a6c7274e3.jpg",
-      "hash": "309a6c7274e3085662b395a5cdba081aa375592ee614b02db255db16d2ac02f2",
+      "file": "maps/500-folsom-994558891691.jpg",
+      "hash": "99455889169139f0ce6886b044ee619b8423771d690cb8f683aeac199953580f",
       "kind": "map",
       "slug": "500-folsom"
     },
     "map:777-tenn": {
-      "bytes": 20521,
+      "bytes": 20523,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/777-tenn-eb0f4e74ecef.jpg",
-      "hash": "eb0f4e74ecefff911c0bcfb52912052c796b7448e0ff371809fb0794bef49d19",
+      "file": "maps/777-tenn-47bc4babd2d5.jpg",
+      "hash": "47bc4babd2d5f7efe75bf28a0fa1ffdca4ba58bfe521ccac54826e7f165f6a97",
       "kind": "map",
       "slug": "777-tenn"
     },
     "map:923-folsom": {
-      "bytes": 20588,
+      "bytes": 20581,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/923-folsom-1f933c475690.jpg",
-      "hash": "1f933c475690017f0d3a13208983e38859397fdb3a39a577f7645b8dc4c3c400",
+      "file": "maps/923-folsom-fcfab78c9087.jpg",
+      "hash": "fcfab78c9087882da9eefc013bbb9bf1be4312422eb4b5c4768c72cfb5f15d27",
       "kind": "map",
       "slug": "923-folsom"
     },
     "map:alchemy": {
-      "bytes": 20646,
+      "bytes": 20651,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/alchemy-f2eee32a9d4e.jpg",
-      "hash": "f2eee32a9d4e81d13947d56738114d6e46e6a5ad66d0b7990a2413a3ab6768ac",
+      "file": "maps/alchemy-3386a1a293be.jpg",
+      "hash": "3386a1a293bea2e05f7b93b11730fd24ed64d81e693207a54d411785ef162a89",
       "kind": "map",
       "slug": "alchemy"
     },
     "map:argenta": {
-      "bytes": 20598,
+      "bytes": 20599,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/argenta-fc2b6a9a91e0.jpg",
-      "hash": "fc2b6a9a91e0f4da0e1c9c1c76bc47e894ae920c3fc21e56fe22af0587c23dac",
+      "file": "maps/argenta-3caffdaee1e2.jpg",
+      "hash": "3caffdaee1e226b74fbf41d00c4ad9952a0faf48748fd33c95b5a3e27f003576",
       "kind": "map",
       "slug": "argenta"
     },
     "map:astella": {
-      "bytes": 20547,
+      "bytes": 20548,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/astella-6f29d0a29ab2.jpg",
-      "hash": "6f29d0a29ab22d5707f761aad05151d18f43229d295c7ca77a4f6c7e45aac807",
+      "file": "maps/astella-0d266be75aba.jpg",
+      "hash": "0d266be75aba9ba9c168d0521ff394bac26d7c35404c9dee3a2a21577ac64936",
       "kind": "map",
       "slug": "astella"
     },
     "map:ava-55-ninth": {
-      "bytes": 20583,
+      "bytes": 20584,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/ava-55-ninth-8989c4a41eff.jpg",
-      "hash": "8989c4a41eff1b4576a0d95c3a75f618a2c2ed5659af1acad7cd2811d2882109",
+      "file": "maps/ava-55-ninth-40eccdf5f6e8.jpg",
+      "hash": "40eccdf5f6e8a38118dc4a18f5b82ff6dba392a85e7369a339a1eb52ca2c3dfa",
       "kind": "map",
       "slug": "ava-55-ninth"
     },
     "map:avalon-dogpatch": {
-      "bytes": 20566,
+      "bytes": 20584,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/avalon-dogpatch-aed5e4c59276.jpg",
-      "hash": "aed5e4c592766ea8f54c0cfefcec7f15eb6c5b4e14ee005eb17038ce0386d6a0",
+      "file": "maps/avalon-dogpatch-ca7fc4771162.jpg",
+      "hash": "ca7fc4771162052cee188d3bb4da6ae483aba4c90497aca8bef65dbdf473487c",
       "kind": "map",
       "slug": "avalon-dogpatch"
     },
     "map:avalon-hayes-valley": {
-      "bytes": 20601,
+      "bytes": 20595,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/avalon-hayes-valley-68aa522bd5c7.jpg",
-      "hash": "68aa522bd5c7335faf28c0674f93292df21b84f7925cdc944ede629fcb9aa772",
+      "file": "maps/avalon-hayes-valley-e740259ff8b2.jpg",
+      "hash": "e740259ff8b2fe94fe5692a4f3f04502251145489f6822601a4e815e463bc914",
       "kind": "map",
       "slug": "avalon-hayes-valley"
     },
     "map:avalon-mission-bay-phase-1": {
-      "bytes": 20572,
+      "bytes": 20569,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/avalon-mission-bay-phase-1-a35f392e61d1.jpg",
-      "hash": "a35f392e61d13b019fa1cf8dd5d6c48823d0b81cbddea996c5e4a4954a4fada8",
+      "file": "maps/avalon-mission-bay-phase-1-5810275bcd84.jpg",
+      "hash": "5810275bcd84a4dd2f801db6be73843ed981b41b9f0d3a4e242b5051de05252c",
       "kind": "map",
       "slug": "avalon-mission-bay-phase-1"
     },
     "map:avalon-mission-bay-phase-2": {
-      "bytes": 20546,
+      "bytes": 20527,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/avalon-mission-bay-phase-2-344120975b07.jpg",
-      "hash": "344120975b07b2d62480126e274ee8fd89ed355220685df27bfb657cc064716c",
+      "file": "maps/avalon-mission-bay-phase-2-8dd8c3a3f8da.jpg",
+      "hash": "8dd8c3a3f8da75f443261adb9e89f6ee494b57e3b5170d35846ba88e5483fd1b",
       "kind": "map",
       "slug": "avalon-mission-bay-phase-2"
     },
     "map:avalon-mission-bay-phase-3": {
-      "bytes": 20567,
+      "bytes": 20570,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/avalon-mission-bay-phase-3-c973f40ff508.jpg",
-      "hash": "c973f40ff508b9672c53bd4626e115d0ebe349aaa253d18b042470b96e9f836b",
+      "file": "maps/avalon-mission-bay-phase-3-649aeeed11f4.jpg",
+      "hash": "649aeeed11f44bd4b866f0613294ac8b912e7215a9028e217ee6748b8ab30e65",
       "kind": "map",
       "slug": "avalon-mission-bay-phase-3"
     },
     "map:avery-450": {
-      "bytes": 20520,
+      "bytes": 20527,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/avery-450-53e9668d7587.jpg",
-      "hash": "53e9668d758731d0e0824081c0f135ae55436d86de6a2cf7d2028e755d3ba595",
+      "file": "maps/avery-450-13073a9f4b91.jpg",
+      "hash": "13073a9f4b911199fd7803c01ea9611a50b60e0b46f20d345687f6c92feaa21f",
       "kind": "map",
       "slug": "avery-450"
     },
     "map:brick-iron-lofts": {
-      "bytes": 20572,
+      "bytes": 20569,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/brick-iron-lofts-a96deed95536.jpg",
-      "hash": "a96deed95536b1576009572b4b280c795301b56daa85a1c344acf1471f11a499",
+      "file": "maps/brick-iron-lofts-da30a2b56fc3.jpg",
+      "hash": "da30a2b56fc3f070d7f81494c6c08f0b34e1e595b6421ff79109bad38d365b0b",
       "kind": "map",
       "slug": "brick-iron-lofts"
     },
     "map:channel-mission-bay": {
-      "bytes": 20558,
+      "bytes": 20569,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/channel-mission-bay-4615c58155ff.jpg",
-      "hash": "4615c58155ff45f2bd0bbc97524aae0a8ef1fe2fe6ac4b7c80ca213fd55c4b96",
+      "file": "maps/channel-mission-bay-7105aba7ec65.jpg",
+      "hash": "7105aba7ec65b6f7ff942082855b0764633108ae86d2d92742657cc6beaa8eb4",
       "kind": "map",
       "slug": "channel-mission-bay"
     },
     "map:chorus": {
-      "bytes": 20545,
+      "bytes": 20549,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/chorus-95db66deb50e.jpg",
-      "hash": "95db66deb50ebe98a9622029ead4684b444d51231fecc814e9990b70fc72f44b",
+      "file": "maps/chorus-5009ed61664b.jpg",
+      "hash": "5009ed61664b287caff458bc1abcd432749a9e94b4905740e6d30f4d1ca4423a",
       "kind": "map",
       "slug": "chorus"
     },
     "map:duboce-apartments": {
-      "bytes": 20585,
+      "bytes": 20597,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/duboce-apartments-8d869cc1d777.jpg",
-      "hash": "8d869cc1d777591f57423f91236509d8be55fa8d947fb97e494920060b8537c2",
+      "file": "maps/duboce-apartments-1930762f5f9d.jpg",
+      "hash": "1930762f5f9d36d16a60f8fda5092c93982f6a0631f697e5ce617dfb7ca87cbe",
       "kind": "map",
       "slug": "duboce-apartments"
     },
     "map:edgewater": {
-      "bytes": 20528,
+      "bytes": 20532,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/edgewater-a736ced475ad.jpg",
-      "hash": "a736ced475ad1771eb87e1e2a18275afafb20685fbb2b0abef9bbffe1c2b531e",
+      "file": "maps/edgewater-54d5c22b17b9.jpg",
+      "hash": "54d5c22b17b9dbdb63480d0ea4be798c7d35d92c72968c68a24eb24bd651da65",
       "kind": "map",
       "slug": "edgewater"
     },
     "map:fifteen-fifty": {
-      "bytes": 20601,
+      "bytes": 20593,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/fifteen-fifty-7413014d0d7b.jpg",
-      "hash": "7413014d0d7b1a706491004f194ec672888b3b8820a7018da4db2289d542e3e1",
+      "file": "maps/fifteen-fifty-b454f9fc1e9c.jpg",
+      "hash": "b454f9fc1e9c8533e163eeffa61d5464017946d8a9b9c5735a890b3796e031a5",
       "kind": "map",
       "slug": "fifteen-fifty"
     },
     "map:hawkins": {
-      "bytes": 20525,
+      "bytes": 20528,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/hawkins-44bde18acafe.jpg",
-      "hash": "44bde18acafe5b73ed4ca9c850b4a9531171046095b48ef0941325d25d6c1591",
+      "file": "maps/hawkins-0c0ced680685.jpg",
+      "hash": "0c0ced680685ae3cd5f6f7972c60f0bdb27568f52cb193f9a6e76b00f77c7020",
       "kind": "map",
       "slug": "hawkins"
     },
     "map:hq": {
-      "bytes": 20575,
+      "bytes": 20584,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/hq-51c619f5e52d.jpg",
-      "hash": "51c619f5e52dd6aac46074973155006daecc61f58437cbfe61390c91098d2b17",
+      "file": "maps/hq-daab8b9b1698.jpg",
+      "hash": "daab8b9b1698402f139500d7f9ecd52a7147c32365ec6ac1e936c8e068b6bdc2",
       "kind": "map",
       "slug": "hq"
     },
     "map:isle-house": {
-      "bytes": 20549,
+      "bytes": 20556,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/isle-house-3530a0cbcd42.jpg",
-      "hash": "3530a0cbcd42c4acfca8886703630b13197dbeb4d6a887ce80b2a7c4c5ac90c1",
+      "file": "maps/isle-house-e3c95cff006a.jpg",
+      "hash": "e3c95cff006a237e289883cff673d0c0c0233e2995e8aab6804f55ba809e8cea",
       "kind": "map",
       "slug": "isle-house"
     },
     "map:jasper": {
-      "bytes": 20552,
+      "bytes": 20550,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/jasper-de62fa33b290.jpg",
-      "hash": "de62fa33b2907397a5fcade7e78db3af11be8c56f0d42f6c9738b8fcc35afef1",
+      "file": "maps/jasper-cf251ea3ab77.jpg",
+      "hash": "cf251ea3ab77c93ae4b36a4bb81973305c1a02bbc2219e23de9e322a7897688f",
       "kind": "map",
       "slug": "jasper"
     },
     "map:konrad-on-the-park": {
-      "bytes": 20577,
+      "bytes": 20573,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/konrad-on-the-park-3c3c54113eae.jpg",
-      "hash": "3c3c54113eae730834d0281b3170dffcc64aa8ea17a798c1fa571c0d401d0696",
+      "file": "maps/konrad-on-the-park-830811a90cbb.jpg",
+      "hash": "830811a90cbb42c4aa700bfafffdffb25e389e3f7a8501c871cff37aa0d54cc1",
       "kind": "map",
       "slug": "konrad-on-the-park"
     },
@@ -293,71 +293,71 @@
       "bytes": 20580,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/lantern-lofts-12ac8e3c9426.jpg",
-      "hash": "12ac8e3c94264bc5543af6898fcc0a637579c0d9f31f488f3f6d72bbd20f0072",
+      "file": "maps/lantern-lofts-10617f06415b.jpg",
+      "hash": "10617f06415b0eaa0c4810382e0894804eb8f7cfafedfb1281783a2f536363b3",
       "kind": "map",
       "slug": "lantern-lofts"
     },
     "map:madelon": {
-      "bytes": 20629,
+      "bytes": 20618,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/madelon-889d66912ed1.jpg",
-      "hash": "889d66912ed10d130484b67ee2e7ccd24b0a184abc5fa13b282e5ed4de4359b4",
+      "file": "maps/madelon-2e6d078df8e8.jpg",
+      "hash": "2e6d078df8e89ae587739f9296bfd1d6651825e35ac6d4a2a63015d2ec7f09d5",
       "kind": "map",
       "slug": "madelon"
     },
     "map:mason-on-mariposa": {
-      "bytes": 20629,
+      "bytes": 20630,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/mason-on-mariposa-e9444bffafdb.jpg",
-      "hash": "e9444bffafdb89b36cd87fa1aa26f64adb3178bd8e8de8aef2345d5f77f3185c",
+      "file": "maps/mason-on-mariposa-cd1b12d42216.jpg",
+      "hash": "cd1b12d4221648a9180f697dc589acab187930a518b736fe212ab4d169e61481",
       "kind": "map",
       "slug": "mason-on-mariposa"
     },
     "map:mb360-1200-4th": {
-      "bytes": 20558,
+      "bytes": 20556,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/mb360-1200-4th-0c6cd03cb01d.jpg",
-      "hash": "0c6cd03cb01dec47dd650283b9afb99f75220034eb455446539f93028c67949b",
+      "file": "maps/mb360-1200-4th-167887dae17b.jpg",
+      "hash": "167887dae17ba7f775ed862471b013e69e645df1857f8c8e3344cb0c9d3dd39f",
       "kind": "map",
       "slug": "mb360-1200-4th"
     },
     "map:mb360-701-china-basin": {
-      "bytes": 20560,
+      "bytes": 20565,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/mb360-701-china-basin-260879999e42.jpg",
-      "hash": "260879999e4255c530a4d86e6afc933d742ca7e0d21dd08b84845ef3e9308f8a",
+      "file": "maps/mb360-701-china-basin-854f69f50c24.jpg",
+      "hash": "854f69f50c242f11c74761ed5d5545f932c279f3f351db771b1ec8f6ac001177",
       "kind": "map",
       "slug": "mb360-701-china-basin"
     },
     "map:mission-bay-windsor": {
-      "bytes": 20540,
+      "bytes": 20551,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/mission-bay-windsor-cf24b5c6b342.jpg",
-      "hash": "cf24b5c6b3420b6d3a57dfa16db8b37a4d9c478a1788737f34664a1a9a577ee6",
+      "file": "maps/mission-bay-windsor-72ca9d3d5137.jpg",
+      "hash": "72ca9d3d51371caa35c9a83e33f0a9ae6d9a243427a280899a91bcd70347ccf5",
       "kind": "map",
       "slug": "mission-bay-windsor"
     },
     "map:modera-rincon-hill": {
-      "bytes": 20544,
+      "bytes": 20536,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/modera-rincon-hill-3c3a7d4aa377.jpg",
-      "hash": "3c3a7d4aa377ddb62f67486b2ccc60c4250fd753ec1ea1d9e33dae1b92bafdba",
+      "file": "maps/modera-rincon-hill-d5aa934e7ab8.jpg",
+      "hash": "d5aa934e7ab859c0454a003dc4381e3eee4117fd39be3cfe1adff1cc558c488d",
       "kind": "map",
       "slug": "modera-rincon-hill"
     },
     "map:mosso-400-clementina": {
-      "bytes": 20592,
+      "bytes": 20587,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/mosso-400-clementina-03a85faa5a65.jpg",
-      "hash": "03a85faa5a6520af065d80850b06dc0cb8d94c16f5767b59ac375a4787ac350f",
+      "file": "maps/mosso-400-clementina-a9510c0826f8.jpg",
+      "hash": "a9510c0826f852c8404bbafa5232c782aa650bd51fb3353c6e2acf9375aedcf6",
       "kind": "map",
       "slug": "mosso-400-clementina"
     },
@@ -365,314 +365,314 @@
       "bytes": 20572,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/mosso-900-folsom-4bada502082a.jpg",
-      "hash": "4bada502082a746768eb9763d302999b357423dd226728d2891f907e1ced91a3",
+      "file": "maps/mosso-900-folsom-fb5bc372e65e.jpg",
+      "hash": "fb5bc372e65ea829200fa7b701b7480d579c362e0fd5cddee947fe0240be972a",
       "kind": "map",
       "slug": "mosso-900-folsom"
     },
     "map:nema": {
-      "bytes": 20563,
+      "bytes": 20556,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/nema-b75911026cc9.jpg",
-      "hash": "b75911026cc9d430736c4092c0b6e9374a72c6fc1ac2c045acf9ad8796a6fda7",
+      "file": "maps/nema-a80b7319d7b2.jpg",
+      "hash": "a80b7319d7b2197e752729ce0c5699070bcc8eb99a7f50f97b17bc5591b80db6",
       "kind": "map",
       "slug": "nema"
     },
     "map:o-m-dogpatch-m": {
-      "bytes": 20568,
+      "bytes": 20576,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/o-m-dogpatch-m-43d1717c3ad0.jpg",
-      "hash": "43d1717c3ad0cff4bb63cb6658eae524bdd9085326675f40ed85f6bce2ff83d1",
+      "file": "maps/o-m-dogpatch-m-4d9d7f5b81fc.jpg",
+      "hash": "4d9d7f5b81fc2e493b47b88038e620bb557f3d92663e532d94552302200be142",
       "kind": "map",
       "slug": "o-m-dogpatch-m"
     },
     "map:o-m-dogpatch-o": {
-      "bytes": 20540,
+      "bytes": 20528,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/o-m-dogpatch-o-d2f9bae95519.jpg",
-      "hash": "d2f9bae955197275d25f975aaf843f75a25ebfcf1473b6a0c191f699adc4f3fb",
+      "file": "maps/o-m-dogpatch-o-7cb4295925b4.jpg",
+      "hash": "7cb4295925b4a12a00eac41b54bf62bec5f7a6cbef4893b0ce0be94c4a9f7e5a",
       "kind": "map",
       "slug": "o-m-dogpatch-o"
     },
     "map:olume": {
-      "bytes": 20584,
+      "bytes": 20573,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/olume-c92944c55d42.jpg",
-      "hash": "c92944c55d420004d40a459d8c119654e41e6cb8defc6d374fbaf67b9d848732",
+      "file": "maps/olume-5d66a6056129.jpg",
+      "hash": "5d66a605612982a3cdfebb55f69cb1a663c7c61332df7379883449cb6398aec1",
       "kind": "map",
       "slug": "olume"
     },
     "map:one-henry-adams-north": {
-      "bytes": 20556,
+      "bytes": 20564,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/one-henry-adams-north-2eac843a7b86.jpg",
-      "hash": "2eac843a7b866a2473ab8fa640d6aceb3f3782cb0ba3eb59af7987062f71555f",
+      "file": "maps/one-henry-adams-north-d415012f6cda.jpg",
+      "hash": "d415012f6cda1b14cfb8f619d8e7b1073b7d6e6a78189ea97beafc85605f368b",
       "kind": "map",
       "slug": "one-henry-adams-north"
     },
     "map:one-henry-adams-south": {
-      "bytes": 20577,
+      "bytes": 20578,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/one-henry-adams-south-370ea026cd4f.jpg",
-      "hash": "370ea026cd4f6c85f6ca9368bbae655992f43d6f300828ba69f529aad6d66f09",
+      "file": "maps/one-henry-adams-south-9de7556dd768.jpg",
+      "hash": "9de7556dd768f4d9dd8833d9f6570cac85aed4852a13a4dfa7c0704782520242",
       "kind": "map",
       "slug": "one-henry-adams-south"
     },
     "map:potrero-1010-egg": {
-      "bytes": 20549,
+      "bytes": 20555,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/potrero-1010-egg-7c377d323086.jpg",
-      "hash": "7c377d323086afe8ac0fe2781467db21ec9727a88ea442f43f84dc2123058af8",
+      "file": "maps/potrero-1010-egg-200ca23b364a.jpg",
+      "hash": "200ca23b364a3a80fbcfa376dff0b1ef54a6146e29496e619843b0ad5c6848ca",
       "kind": "map",
       "slug": "potrero-1010-egg"
     },
     "map:potrero-1010-wedge": {
-      "bytes": 20540,
+      "bytes": 20531,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/potrero-1010-wedge-41340c392437.jpg",
-      "hash": "41340c39243706c55241d4d608b97fd7d1a71d0b187534a5789b8ffe033f58e4",
+      "file": "maps/potrero-1010-wedge-3431dfa9d8cb.jpg",
+      "hash": "3431dfa9d8cb1b8de525dcce08033f6b87c2ae7e754f674a01ac62d0f74b6e41",
       "kind": "map",
       "slug": "potrero-1010-wedge"
     },
     "map:prism": {
-      "bytes": 20601,
+      "bytes": 20586,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/prism-9d2be342101f.jpg",
-      "hash": "9d2be342101f4c80bd5cf75eeae60b81646dcf4769e9b40bfdfffb6aa73189b8",
+      "file": "maps/prism-113d226e0d5b.jpg",
+      "hash": "113d226e0d5b38ee60edcc9d3b4c4a1fe5418727eef1023e0007302ca34f4303",
       "kind": "map",
       "slug": "prism"
     },
     "map:quincy": {
-      "bytes": 20542,
+      "bytes": 20539,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/quincy-8a04699e8375.jpg",
-      "hash": "8a04699e8375cf094728217be51fcc454256b1705f474293ce69e49d1d58e36b",
+      "file": "maps/quincy-755f4b30b01c.jpg",
+      "hash": "755f4b30b01c30e48da0de0581a95582ffd4766f216678ddd2b7c202d0666891",
       "kind": "map",
       "slug": "quincy"
     },
     "map:rincon-green": {
-      "bytes": 20544,
+      "bytes": 20559,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/rincon-green-0f8dd2fa3d9c.jpg",
-      "hash": "0f8dd2fa3d9c082d1e1b7e28e3cf71e3c2cf034ab922af0fbea28eac2e05b445",
+      "file": "maps/rincon-green-89bf6405ae5b.jpg",
+      "hash": "89bf6405ae5b1dffa9278b25056167baf12adb30cc32f0add514d9ee3c3c9aab",
       "kind": "map",
       "slug": "rincon-green"
     },
     "map:sage-at-potrero": {
-      "bytes": 20549,
+      "bytes": 20542,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/sage-at-potrero-0210b2b25153.jpg",
-      "hash": "0210b2b251534048d87abb57cc0e0901f8910edeb18aada40ae80767df53453b",
+      "file": "maps/sage-at-potrero-571ec693f794.jpg",
+      "hash": "571ec693f7945d3e2dd50fc5fbbb3904ebf75d42ba2172694aaa66d4091ab05f",
       "kind": "map",
       "slug": "sage-at-potrero"
     },
     "map:solaire": {
-      "bytes": 20579,
+      "bytes": 20569,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/solaire-0ecb489464ca.jpg",
-      "hash": "0ecb489464ca587402e8b1434cde5ba41b615f1b7ccfe3e96dddd164b58a283e",
+      "file": "maps/solaire-0c67d1d812ad.jpg",
+      "hash": "0c67d1d812ad0b1cf3f0181d2c76c1e75f21ca2b320bc3cd6f64d1665adb54ff",
       "kind": "map",
       "slug": "solaire"
     },
     "map:soma-at-788": {
-      "bytes": 20564,
+      "bytes": 20574,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/soma-at-788-79bb8a8217b0.jpg",
-      "hash": "79bb8a8217b0448afcc7a7e33f9f3f036a8dda7f583aef10301d0b478b4f4a87",
+      "file": "maps/soma-at-788-a802dce0aeff.jpg",
+      "hash": "a802dce0aeff5571c92b3bc97ca03aebd0f7a9312c68dc6532ac1efdadcdd5c6",
       "kind": "map",
       "slug": "soma-at-788"
     },
     "map:spera": {
-      "bytes": 20556,
+      "bytes": 20557,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/spera-2f69049ebee7.jpg",
-      "hash": "2f69049ebee7973a7f803f08b90cca051e5996fd51f943668d951d8756889f8e",
+      "file": "maps/spera-7a82e1e17301.jpg",
+      "hash": "7a82e1e17301d06f8f96482203e95f0ca5122bf3bf682fc956e92e1f9b59ebd3",
       "kind": "map",
       "slug": "spera"
     },
     "map:strata-mission-bay": {
-      "bytes": 20523,
+      "bytes": 20527,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/strata-mission-bay-ac5fc48dd7ed.jpg",
-      "hash": "ac5fc48dd7ed72778c61a537fa84298284234f48b22e55de06b857624927c8cc",
+      "file": "maps/strata-mission-bay-b8deab08d37c.jpg",
+      "hash": "b8deab08d37c94d07d1c00551069edd32c4a02ee4663307bf835972d096d3c9a",
       "kind": "map",
       "slug": "strata-mission-bay"
     },
     "map:the-brady": {
-      "bytes": 20576,
+      "bytes": 20581,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/the-brady-bd919a59cd2a.jpg",
-      "hash": "bd919a59cd2a707643525ae1910ee557d7da7476b6f1aaef15b85572d3fbb40e",
+      "file": "maps/the-brady-199a1aba3d10.jpg",
+      "hash": "199a1aba3d10d2124b451852e35933bc7234c11c82caea4805c3e80dce20e40a",
       "kind": "map",
       "slug": "the-brady"
     },
     "map:the-canyon": {
-      "bytes": 20554,
+      "bytes": 20534,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/the-canyon-d3c69a251984.jpg",
-      "hash": "d3c69a2519844c26b37d14703500ac6889242c058c58480ec4ce312c06c1d852",
+      "file": "maps/the-canyon-6a826d8226b6.jpg",
+      "hash": "6a826d8226b654b99449c46ddef01629a3cd41edca9ffe6878e5b8c56263a0f0",
       "kind": "map",
       "slug": "the-canyon"
     },
     "map:the-gantry": {
-      "bytes": 20558,
+      "bytes": 20571,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/the-gantry-ed0d18ca7730.jpg",
-      "hash": "ed0d18ca77300d2dbeb0ad315aeedb002f6971b2f86a743051c298008d610d92",
+      "file": "maps/the-gantry-6b56e685e42f.jpg",
+      "hash": "6b56e685e42f64846cf835df4b2b715ffebfb5d4078a9cb3bb60e6900d02a079",
       "kind": "map",
       "slug": "the-gantry"
     },
     "map:the-george": {
-      "bytes": 20550,
+      "bytes": 20549,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/the-george-d32504a29432.jpg",
-      "hash": "d32504a29432165a6761702ba473e4a71d424004c8f78ffa6bc68979b86e0b49",
+      "file": "maps/the-george-7e61b00fd07c.jpg",
+      "hash": "7e61b00fd07cf04edb86e10998da346802b1eaa9e305a731bc66baff1dbb3277",
       "kind": "map",
       "slug": "the-george"
     },
     "map:the-landing": {
-      "bytes": 20612,
+      "bytes": 20602,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/the-landing-1185356db33a.jpg",
-      "hash": "1185356db33a231401fa7317c0b3515d5f01f9e582c1633485fba87937933f57",
+      "file": "maps/the-landing-909672cc9abe.jpg",
+      "hash": "909672cc9abecc9f9118b97b63859bd1b90e629378898a9bde262e67fbf6ac00",
       "kind": "map",
       "slug": "the-landing"
     },
     "map:the-mariposa": {
-      "bytes": 20542,
+      "bytes": 20553,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/the-mariposa-898508e572c4.jpg",
-      "hash": "898508e572c48ea84418b5d2141da3df1e255e48b30c9bf799fcb7730397ef73",
+      "file": "maps/the-mariposa-a38f4d1d2de0.jpg",
+      "hash": "a38f4d1d2de0f7fca71c252039b8e961ce76ca5b773eddb5f1a9ba4f75436826",
       "kind": "map",
       "slug": "the-mariposa"
     },
     "map:the-martin": {
-      "bytes": 20551,
+      "bytes": 20546,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/the-martin-8b36bc8a194e.jpg",
-      "hash": "8b36bc8a194ee9b72ffeb7fd523f80674bf51035b1be69e205feff3ecfcf9e1c",
+      "file": "maps/the-martin-9ed8cdd2279a.jpg",
+      "hash": "9ed8cdd2279a6455aa7e8f6ba22a2040b8586c6e098f154a956bdc75f344762e",
       "kind": "map",
       "slug": "the-martin"
     },
     "map:the-oak-sf": {
-      "bytes": 20580,
+      "bytes": 20586,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/the-oak-sf-f542d0cd1680.jpg",
-      "hash": "f542d0cd16803ee45a3edb528fa99d254f0d5a9a7d183aa1919bd085449e9eeb",
+      "file": "maps/the-oak-sf-9f9d757e8791.jpg",
+      "hash": "9f9d757e879195c5fc9c64d578111fa7cd95b3cc2efb2712fe986a99d9f9840b",
       "kind": "map",
       "slug": "the-oak-sf"
     },
     "map:the-paramount": {
-      "bytes": 20555,
+      "bytes": 20568,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/the-paramount-aa064b4e990a.jpg",
-      "hash": "aa064b4e990a951c7590849638d9f18d37caab8d8e1249824972afc6ddba71cc",
+      "file": "maps/the-paramount-d3f7380603c5.jpg",
+      "hash": "d3f7380603c531bce5e97e45fc5e959a21b857c74840fe0177206d557060f94c",
       "kind": "map",
       "slug": "the-paramount"
     },
     "map:trinity-place-1177-market": {
-      "bytes": 20573,
+      "bytes": 20575,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/trinity-place-1177-market-4fd0082c6265.jpg",
-      "hash": "4fd0082c626547b9156ed8fdb1b168e2fb32590f3d2a992ce61d91e34111443c",
+      "file": "maps/trinity-place-1177-market-32086a2bd7f8.jpg",
+      "hash": "32086a2bd7f8d5f110b534fd0384b48100a5230b6886ab936a1f880fb5558d4d",
       "kind": "map",
       "slug": "trinity-place-1177-market"
     },
     "map:trinity-place-1188-mission": {
-      "bytes": 20587,
+      "bytes": 20582,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/trinity-place-1188-mission-06bf5088558f.jpg",
-      "hash": "06bf5088558f991add33be1e4fedfd215fde8b95cbdbfef0a4de9f18d26b9b80",
+      "file": "maps/trinity-place-1188-mission-59c405574947.jpg",
+      "hash": "59c405574947e688b89eeabe060276660d0ae351bf4fe5fc1e7cfc07b3540025",
       "kind": "map",
       "slug": "trinity-place-1188-mission"
     },
     "map:trinity-place-33-8th": {
-      "bytes": 20551,
+      "bytes": 20564,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/trinity-place-33-8th-d7a31dbbc97e.jpg",
-      "hash": "d7a31dbbc97e3e3deaadcbe83aa5ec66c7db21fab9ba7a3b010ebc31b8ceeabc",
+      "file": "maps/trinity-place-33-8th-e253016b00da.jpg",
+      "hash": "e253016b00da88adfd7504d8f5fa69979044058090917749de77e6919b2bb9a1",
       "kind": "map",
       "slug": "trinity-place-33-8th"
     },
     "map:vance": {
-      "bytes": 20587,
+      "bytes": 20592,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/vance-dbad7e60e061.jpg",
-      "hash": "dbad7e60e061c67194c7d12489a167376231cf1cfd89cfa5c45048966e99afcc",
+      "file": "maps/vance-cbc9f13695b6.jpg",
+      "hash": "cbc9f13695b6c1d7bf673ea0f4859771a6cb0a6821aff99d2ce32a308f73fabe",
       "kind": "map",
       "slug": "vance"
     },
     "map:vara": {
-      "bytes": 20577,
+      "bytes": 20560,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/vara-38e1fd9cee56.jpg",
-      "hash": "38e1fd9cee564f8735be0f5bbb0b9a2396b69b06433bb2b277e123455c7cbaf2",
+      "file": "maps/vara-bec5c3caa909.jpg",
+      "hash": "bec5c3caa90997211aba3290086b65d727188f1e9bb375270833bc08f42adb7f",
       "kind": "map",
       "slug": "vara"
     },
     "map:venn-on-market": {
-      "bytes": 20615,
+      "bytes": 20612,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/venn-on-market-9e9ef397468d.jpg",
-      "hash": "9e9ef397468d191e306d88eeecacf5fd944b3772ba100d4411ada16523bf88a4",
+      "file": "maps/venn-on-market-c4f58a00e1ad.jpg",
+      "hash": "c4f58a00e1ade0dd68fb1f12e4c3001b34ff6cb5ffe59c180f438bc0c0f215a8",
       "kind": "map",
       "slug": "venn-on-market"
     },
     "map:venue": {
-      "bytes": 20518,
+      "bytes": 20530,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/venue-c3e8e31d6320.jpg",
-      "hash": "c3e8e31d632058cdd8c2fd88738ebccdae07d76d3e567abbc8288a363263c5ea",
+      "file": "maps/venue-1239ef66a704.jpg",
+      "hash": "1239ef66a704ce9343d1642dbc6fc8cc01f440fe1da383372d24bf7734a696a7",
       "kind": "map",
       "slug": "venue"
     },
     "map:verde": {
-      "bytes": 20597,
+      "bytes": 20588,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/verde-3096ca49db12.jpg",
-      "hash": "3096ca49db122f457b2da0667bdf40ada49d034247c10c46b5bd8dee423e77d2",
+      "file": "maps/verde-0391c938e641.jpg",
+      "hash": "0391c938e641ee91e18a127fdced715810593875da004bcb4fbf49b6f227c138",
       "kind": "map",
       "slug": "verde"
     },
     "map:windsor-dogpatch": {
-      "bytes": 20545,
+      "bytes": 20542,
       "displayHeight": 191,
       "displayWidth": 136,
-      "file": "maps/windsor-dogpatch-8bab0c7a33f1.jpg",
-      "hash": "8bab0c7a33f19bd8b20e3887f4d350ac9dd96398e2bbce17570c9f19fd4f8977",
+      "file": "maps/windsor-dogpatch-d3609de7b40d.jpg",
+      "hash": "d3609de7b40d364bf4aafa3efcd26f86dc9faba2fc38c1e7d9c69fe5751ed48e",
       "kind": "map",
       "slug": "windsor-dogpatch"
     },
@@ -969,14 +969,6 @@
       "displayWidth": 272,
       "file": "plans/490-avenue-of-the-palms/490-avenue-of-the-palms-b07-e298f199fe52.jpg",
       "hash": "e298f199fe52f0e4484370a9007b48f0093bc0a8e4d90d507f0a87ce284c8cd3",
-      "kind": "plan",
-      "slug": "490-avenue-of-the-palms"
-    },
-    "plan:490-avenue-of-the-palms|assets/490-avenue-of-the-palms-b10.jpg": {
-      "bytes": 28738,
-      "displayWidth": 272,
-      "file": "plans/490-avenue-of-the-palms/490-avenue-of-the-palms-b10-177b84821eb8.jpg",
-      "hash": "177b84821eb8b66e37f898cda31b0c6f31ef5f93b6fd9d93d82373759ee2bb0e",
       "kind": "plan",
       "slug": "490-avenue-of-the-palms"
     },
@@ -1460,11 +1452,11 @@
       "kind": "plan",
       "slug": "ava-55-ninth"
     },
-    "plan:ava-55-ninth|assets/ava-55-ninth-b5-1138.jpg": {
-      "bytes": 29750,
+    "plan:ava-55-ninth|assets/ava-55-ninth-b4.jpg": {
+      "bytes": 28064,
       "displayWidth": 272,
-      "file": "plans/ava-55-ninth/ava-55-ninth-b5-1138-ecf10ced88d9.jpg",
-      "hash": "ecf10ced88d9afbb583578ccfa4ee7bf3aebc4bc9c87dfb3aa42fa5e0dea1493",
+      "file": "plans/ava-55-ninth/ava-55-ninth-b4-24c9c037ce41.jpg",
+      "hash": "24c9c037ce417bb654e6bbb29cd181f0d6119cc204f2a57d8550087b879bab1a",
       "kind": "plan",
       "slug": "ava-55-ninth"
     },
@@ -1588,14 +1580,6 @@
       "kind": "plan",
       "slug": "avalon-dogpatch"
     },
-    "plan:avalon-hayes-valley|assets/avalon-hayes-valley-b2-992.jpg": {
-      "bytes": 45063,
-      "displayWidth": 272,
-      "file": "plans/avalon-hayes-valley/avalon-hayes-valley-b2-992-3fd96b8a8e5b.jpg",
-      "hash": "3fd96b8a8e5baef5769cc88286de28d99be0cbe17f79201df8c262310590a783",
-      "kind": "plan",
-      "slug": "avalon-hayes-valley"
-    },
     "plan:avalon-hayes-valley|assets/avalon-hayes-valley-s1-446.jpg": {
       "bytes": 58228,
       "displayWidth": 272,
@@ -1611,22 +1595,6 @@
       "hash": "044ff034bb94640a93aa6f8f6ab158e2435cfb974df5abbdd2d20f61aa6e6bf3",
       "kind": "plan",
       "slug": "avalon-hayes-valley"
-    },
-    "plan:avalon-mission-bay-phase-1|assets/avalon-mission-bay-phase-1-a5.jpg": {
-      "bytes": 54533,
-      "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-1/avalon-mission-bay-phase-1-a5-cd55a80576f2.jpg",
-      "hash": "cd55a80576f26b861e279ee2c3c813af1b54b751d00a82c13d081fb4c0c4facc",
-      "kind": "plan",
-      "slug": "avalon-mission-bay-phase-1"
-    },
-    "plan:avalon-mission-bay-phase-1|assets/avalon-mission-bay-phase-1-b1.jpg": {
-      "bytes": 58656,
-      "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-1/avalon-mission-bay-phase-1-b1-3bc37670b499.jpg",
-      "hash": "3bc37670b499ad9be5811cdb11952094f1b3939523f28abb7b6c9a5a6326065d",
-      "kind": "plan",
-      "slug": "avalon-mission-bay-phase-1"
     },
     "plan:avalon-mission-bay-phase-2|assets/avalon-mission-bay-phase-2-a25.jpg": {
       "bytes": 49035,
@@ -1700,14 +1668,6 @@
       "kind": "plan",
       "slug": "avalon-mission-bay-phase-3"
     },
-    "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-b2-h.jpg": {
-      "bytes": 51903,
-      "displayWidth": 272,
-      "file": "plans/avalon-mission-bay-phase-3/avalon-mission-bay-phase-3-b2-h-3b68188e9c09.jpg",
-      "hash": "3b68188e9c092407740eb8f9ae201799f9ea2560ab16ff181f19e6122dd97d78",
-      "kind": "plan",
-      "slug": "avalon-mission-bay-phase-3"
-    },
     "plan:avalon-mission-bay-phase-3|assets/avalon-mission-bay-phase-3-s1-m.jpg": {
       "bytes": 55295,
       "displayWidth": 272,
@@ -1753,14 +1713,6 @@
       "displayWidth": 272,
       "file": "plans/brick-iron-lofts/brick-iron-lofts-0x1-a-382600074026.jpg",
       "hash": "3826000740264aea586fd3d48c4d302364f6df9ef2541b36ebbd7dec95769438",
-      "kind": "plan",
-      "slug": "brick-iron-lofts"
-    },
-    "plan:brick-iron-lofts|assets/brick-iron-lofts-0x1-b.jpg": {
-      "bytes": 37424,
-      "displayWidth": 272,
-      "file": "plans/brick-iron-lofts/brick-iron-lofts-0x1-b-7968709d754a.jpg",
-      "hash": "7968709d754a27b8feaa2a7f982bd140236c753ef68f8e7cff9ae2c7be4a753a",
       "kind": "plan",
       "slug": "brick-iron-lofts"
     },
@@ -2308,19 +2260,19 @@
       "kind": "plan",
       "slug": "hq"
     },
-    "plan:hq|assets/hq-b1d.jpg": {
-      "bytes": 49310,
-      "displayWidth": 272,
-      "file": "plans/hq/hq-b1d-81493de81967.jpg",
-      "hash": "81493de819674f31e6b3f8107f73b6b24e9313faa223d5b76afedeb97cdd807f",
-      "kind": "plan",
-      "slug": "hq"
-    },
     "plan:hq|assets/hq-b1g.jpg": {
       "bytes": 46756,
       "displayWidth": 272,
       "file": "plans/hq/hq-b1g-1f21df0295b0.jpg",
       "hash": "1f21df0295b0777688ee8660b6383e55dd52c5b2815af41d3e88f934bafeaa01",
+      "kind": "plan",
+      "slug": "hq"
+    },
+    "plan:hq|assets/hq-b1i.jpg": {
+      "bytes": 48002,
+      "displayWidth": 272,
+      "file": "plans/hq/hq-b1i-dd83cd4985d6.jpg",
+      "hash": "dd83cd4985d6e313614ded12665ce06e5052c31ed59047f9d3d1bfc9e5692f88",
       "kind": "plan",
       "slug": "hq"
     },
@@ -2460,14 +2412,6 @@
       "kind": "plan",
       "slug": "isle-house"
     },
-    "plan:isle-house|assets/isle-house-2-bed-2-bath-n.jpg": {
-      "bytes": 42007,
-      "displayWidth": 272,
-      "file": "plans/isle-house/isle-house-2-bed-2-bath-n-16129209e482.jpg",
-      "hash": "16129209e482e2596582e704f086ead78b0e031d93f88d523016c012fdcb0c9d",
-      "kind": "plan",
-      "slug": "isle-house"
-    },
     "plan:isle-house|assets/isle-house-studio-a.jpg": {
       "bytes": 25983,
       "displayWidth": 272,
@@ -2572,6 +2516,14 @@
       "kind": "plan",
       "slug": "madelon"
     },
+    "plan:madelon|assets/madelon-a4.jpg": {
+      "bytes": 34671,
+      "displayWidth": 272,
+      "file": "plans/madelon/madelon-a4-6e2150a1da38.jpg",
+      "hash": "6e2150a1da38458873d839d9ae524311af887539cb08ddd522f4648448ed9fc0",
+      "kind": "plan",
+      "slug": "madelon"
+    },
     "plan:madelon|assets/madelon-a5.jpg": {
       "bytes": 16019,
       "displayWidth": 272,
@@ -2657,14 +2609,6 @@
       "displayWidth": 272,
       "file": "plans/mason-on-mariposa/mason-on-mariposa-masonfp-62-99798fc2ef6f.jpg",
       "hash": "99798fc2ef6fc5e9c598da61695eae1d689259d20f549b77258aaa21d111c60c",
-      "kind": "plan",
-      "slug": "mason-on-mariposa"
-    },
-    "plan:mason-on-mariposa|assets/mason-on-mariposa-masonfp-74.jpg": {
-      "bytes": 47394,
-      "displayWidth": 272,
-      "file": "plans/mason-on-mariposa/mason-on-mariposa-masonfp-74-162d7a7a729a.jpg",
-      "hash": "162d7a7a729a53264b93da8413aa61520c777d20fd9771950d3ff0fd54ee4c66",
       "kind": "plan",
       "slug": "mason-on-mariposa"
     },
@@ -2755,6 +2699,14 @@
       "hash": "00d21acc02f85760179623e77422c740e431a765a144cd61cbb7abafe0c94194",
       "kind": "plan",
       "slug": "mb360-701-china-basin"
+    },
+    "plan:mission-bay-windsor|assets/mission-bay-windsor-a3.jpg": {
+      "bytes": 23784,
+      "displayWidth": 272,
+      "file": "plans/mission-bay-windsor/mission-bay-windsor-a3-96f22591b463.jpg",
+      "hash": "96f22591b463a4b8c42c5851e6669a319c9645099fc009332e05a71822459c8f",
+      "kind": "plan",
+      "slug": "mission-bay-windsor"
     },
     "plan:mission-bay-windsor|assets/mission-bay-windsor-a8.jpg": {
       "bytes": 23723,
@@ -2964,6 +2916,14 @@
       "kind": "plan",
       "slug": "mosso-900-folsom"
     },
+    "plan:mosso-900-folsom|assets/mosso-900-folsom-2n-ground.jpg": {
+      "bytes": 39006,
+      "displayWidth": 272,
+      "file": "plans/mosso-900-folsom/mosso-900-folsom-2n-ground-4ab04abad6d2.jpg",
+      "hash": "4ab04abad6d2d47f880c0d50ae0abe0dca4fd993b55006371109b25b196eef47",
+      "kind": "plan",
+      "slug": "mosso-900-folsom"
+    },
     "plan:mosso-900-folsom|assets/mosso-900-folsom-2p-ground.jpg": {
       "bytes": 33393,
       "displayWidth": 272,
@@ -3033,14 +2993,6 @@
       "displayWidth": 272,
       "file": "plans/nema/nema-1-k-ddcfe6a91796.jpg",
       "hash": "ddcfe6a917966982d70249ed098d15ce2cd5e69884ea9e08f8d640402e3fc3b5",
-      "kind": "plan",
-      "slug": "nema"
-    },
-    "plan:nema|assets/nema-1-v2.jpg": {
-      "bytes": 19608,
-      "displayWidth": 272,
-      "file": "plans/nema/nema-1-v2-85b61a7ab149.jpg",
-      "hash": "85b61a7ab1496e470d21c9b0355f48928805a06ee2e50066047b6311f720a661",
       "kind": "plan",
       "slug": "nema"
     },
@@ -3148,6 +3100,14 @@
       "kind": "plan",
       "slug": "one-henry-adams-north"
     },
+    "plan:one-henry-adams-north|assets/one-henry-adams-north-studio-a.jpg": {
+      "bytes": 39842,
+      "displayWidth": 272,
+      "file": "plans/one-henry-adams-north/one-henry-adams-north-studio-a-8efed91b220f.jpg",
+      "hash": "8efed91b220f0b5b638fda10f2c843935b845cd2b9b1d12b90dc1061efc1da9a",
+      "kind": "plan",
+      "slug": "one-henry-adams-north"
+    },
     "plan:one-henry-adams-south|assets/one-henry-adams-south-1-bedroom-ij.jpg": {
       "bytes": 33120,
       "displayWidth": 272,
@@ -3180,6 +3140,14 @@
       "kind": "plan",
       "slug": "potrero-1010-wedge"
     },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-1-bedroom-c-with-balcony.jpg": {
+      "bytes": 23402,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-1-bedroom-c-with-balcony-24bdfd75e9bb.jpg",
+      "hash": "24bdfd75e9bb8b485b36ee78359a76846933fb650b383e26bdcbb02123e4abb1",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
     "plan:potrero-1010-wedge|assets/potrero-1010-wedge-2-bedroom-a-with-balcony.jpg": {
       "bytes": 32422,
       "displayWidth": 272,
@@ -3188,19 +3156,19 @@
       "kind": "plan",
       "slug": "potrero-1010-wedge"
     },
-    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-2-bedroom-a.jpg": {
-      "bytes": 32821,
-      "displayWidth": 272,
-      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-2-bedroom-a-853c7ac497e4.jpg",
-      "hash": "853c7ac497e49bb25d995b375cdc8bff3a2be2df03ba943e649620a87d3173f8",
-      "kind": "plan",
-      "slug": "potrero-1010-wedge"
-    },
     "plan:potrero-1010-wedge|assets/potrero-1010-wedge-2-bedroom-a4.jpg": {
       "bytes": 31773,
       "displayWidth": 272,
       "file": "plans/potrero-1010-wedge/potrero-1010-wedge-2-bedroom-a4-a7a4f43c2785.jpg",
       "hash": "a7a4f43c27855e6ccce98c35067c3976f639c8db0fb103bafb61322838721d19",
+      "kind": "plan",
+      "slug": "potrero-1010-wedge"
+    },
+    "plan:potrero-1010-wedge|assets/potrero-1010-wedge-2-bedroom-a5-with-balcony.jpg": {
+      "bytes": 35088,
+      "displayWidth": 272,
+      "file": "plans/potrero-1010-wedge/potrero-1010-wedge-2-bedroom-a5-with-balcony-7744082b77c4.jpg",
+      "hash": "7744082b77c4328e5cf87cd5ad34e991ead598f0636bc5572ef06eaac2941298",
       "kind": "plan",
       "slug": "potrero-1010-wedge"
     },
@@ -3372,14 +3340,6 @@
       "kind": "plan",
       "slug": "quincy"
     },
-    "plan:quincy|assets/quincy-b10.jpg": {
-      "bytes": 26156,
-      "displayWidth": 272,
-      "file": "plans/quincy/quincy-b10-113f91e7c1cc.jpg",
-      "hash": "113f91e7c1cc82ff4aa2179e5a7484d1283aa94f4cb675c3302afa0cd5edd433",
-      "kind": "plan",
-      "slug": "quincy"
-    },
     "plan:quincy|assets/quincy-b15.jpg": {
       "bytes": 33631,
       "displayWidth": 272,
@@ -3468,14 +3428,6 @@
       "kind": "plan",
       "slug": "sage-at-potrero"
     },
-    "plan:sage-at-potrero|assets/sage-at-potrero-a5.jpg": {
-      "bytes": 44867,
-      "displayWidth": 272,
-      "file": "plans/sage-at-potrero/sage-at-potrero-a5-94895955b819.jpg",
-      "hash": "94895955b81926839806f4a5255b59b8551e18ad34cd4a63c733039b096420f9",
-      "kind": "plan",
-      "slug": "sage-at-potrero"
-    },
     "plan:sage-at-potrero|assets/sage-at-potrero-a6.jpg": {
       "bytes": 41676,
       "displayWidth": 272,
@@ -3515,14 +3467,6 @@
       "hash": "a63a89f81a3a288d111cee997e29f6d748d393421370a6136ae84e395f3c9356",
       "kind": "plan",
       "slug": "sage-at-potrero"
-    },
-    "plan:solaire|assets/solaire-01.svg": {
-      "bytes": 13829,
-      "displayWidth": 272,
-      "file": "plans/solaire/solaire-01-632f3d19c4b8.jpg",
-      "hash": "632f3d19c4b848bece0e96ffc5c070a5a25392e196584d90384ff0eefb12ccb6",
-      "kind": "plan",
-      "slug": "solaire"
     },
     "plan:solaire|assets/solaire-03.svg": {
       "bytes": 14603,
